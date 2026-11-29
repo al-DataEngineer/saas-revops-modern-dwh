@@ -1,0 +1,5 @@
+acquisition_channel,total_marketing_spend,total_leads,total_customers,active_customers,churned_customers,lead_to_customer_pct,channel_churn_rate_pct,avg_lifetime_months,avg_arpu,gross_margin_ltv,cac,ltv_to_cac_ratio,cac_payback_months
+Organic,65704.17,2240,136,90,46,6.07,33.82,10.01,502.82,4025.52,483.12,8.33,1.2
+Partner,98934.78,2883,71,59,12,2.46,16.9,12.0,620.83,5959.98,1393.45,4.28,2.81
+Outbound,260051.84,7923,121,79,42,1.53,34.71,11.13,494.4,4403.0,2149.19,2.05,5.43
+Paid Ads,418354.53,12075,172,74,98,1.42,56.98,7.99,287.0,1835.47,2432.29,0.75,10.59

@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# dbt artifacts & local state
+dbt_revops/target/
+dbt_revops/dbt_packages/
+dbt_revops/logs/
+dbt_revops/.user.yml
+
+# OS & Editor
+.DS_Store
+.vscode/

@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: "Data akun klien yang sudah dibersihkan dan bebas duplikat."
+    columns:
+      - name: account_id
+        data_tests:
+          - unique
+          - not_null
+      - name: industry
+        data_tests:
+          - accepted_values:
+              values: ['FinTech', 'E-Commerce', 'Logistics', 'Healthcare', 'EdTech', 'Manufacturing']
+      - name: acquisition_channel
+        data_tests:
+          - accepted_values:
+              values: ['Paid Ads', 'Organic', 'Outbound', 'Partner']
+
+  - name: stg_subscriptions
+    description: "Log transaksi langganan bebas double-webhook dan anomali negatif."
+    columns:
+      - name: event_id
+        data_tests:
+          - unique
+          - not_null
+      - name: account_id
+        data_tests:
+          - not_null
+      - name: plan_name
+        data_tests:
+          - accepted_values:
+              values: ['Starter', 'Growth', 'Enterprise']
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              values: ['new', 'renewal', 'expansion', 'contraction', 'churn']
+
+  - name: stg_product_events
+    description: "Telemetri pemakaian produk bulanan per akun."
+    columns:
+      - name: log_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_support_tickets
+    description: "Tiket layanan pelanggan dan status SLA."
+    columns:
+      - name: ticket_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_marketing_spend
+    description: "Belanja iklan bulanan per channel akuisisi."
+    columns:
+      - name: spend_month
+        data_tests:
+          - not_null
+      - name: acquisition_channel
+        data_tests:
+          - not_null

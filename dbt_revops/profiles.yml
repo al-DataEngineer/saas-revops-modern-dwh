@@ -1,0 +1,8 @@
+dbt_revops:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: '../data/cloudpulse_dwh.duckdb'
+      schema: main
+      threads: 4

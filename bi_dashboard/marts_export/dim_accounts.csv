@@ -1,0 +1,501 @@
+account_id,company_name,industry,company_size,country,acquisition_channel,signup_date,cohort_month,current_plan,current_mrr,current_arr,is_active,churn_month,total_active_months,lifetime_revenue,latest_health_score,latest_health_status,latest_seat_utilization,latest_feature_adoption,latest_sla_breaches
+ACC-0001,"Rodriguez, Figueroa and Sanchez",Manufacturing,21-100,Thailand,Paid Ads,2025-09-04,2025-09-01,Growth,0.0,0.0,false,2025-10-01,1,299.0,20.4,At Risk,0.2,38.4,2
+ACC-0002,Doyle Ltd,Logistics,21-100,Indonesia,Organic,2025-09-09,2025-09-01,Enterprise,999.0,11988.0,true,,14,9086.0,94.7,Healthy,0.9467,90.3,0
+ACC-0003,"Mcclain, Miller and Henderson",E-Commerce,1-20,Thailand,Paid Ads,2026-01-02,2026-01-01,Starter,99.0,1188.0,true,,10,990.0,89.3,Healthy,0.8,89.5,0
+ACC-0004,Davis and Sons,FinTech,1-20,Indonesia,Outbound,2026-07-13,2026-07-01,Starter,99.0,1188.0,true,,4,396.0,82.5,Healthy,0.8,70.0,0
+ACC-0005,"Guzman, Hoffman and Baldwin",Manufacturing,1-20,Indonesia,Paid Ads,2026-04-19,2026-04-01,Starter,99.0,1188.0,true,,7,693.0,56.1,Needs Attention,0.6,86.0,1
+ACC-0006,"Gardner, Robinson and Lawrence",FinTech,21-100,Singapore,Partner,2026-02-12,2026-02-01,Growth,299.0,3588.0,true,,9,2691.0,85.3,Healthy,0.85,73.0,0
+ACC-0007,Blake and Sons,Healthcare,1-20,Indonesia,Paid Ads,2025-11-22,2025-11-01,Starter,0.0,0.0,false,2026-03-01,4,396.0,20.8,At Risk,0.2,39.4,2
+ACC-0008,"Henderson, Ramirez and Lewis",EdTech,1-20,Indonesia,Paid Ads,2025-09-15,2025-09-01,Starter,0.0,0.0,false,2026-03-01,6,594.0,45.0,Needs Attention,0.2,22.9,0
+ACC-0009,Garcia-James,Logistics,21-100,Philippines,Outbound,2025-07-19,2025-07-01,Growth,299.0,3588.0,true,,16,4784.0,79.7,Healthy,0.7,72.1,0
+ACC-0010,Abbott-Munoz,Healthcare,1-20,Indonesia,Paid Ads,2025-05-10,2025-05-01,Starter,0.0,0.0,false,2025-07-01,2,198.0,35.0,At Risk,0.2,37.2,1
+ACC-0011,Blair PLC,Manufacturing,1-20,Malaysia,Organic,2025-03-05,2025-03-01,Starter,0.0,0.0,false,2025-06-01,3,297.0,21.3,At Risk,0.2,26.7,1
+ACC-0012,Dudley Group,Manufacturing,21-100,Indonesia,Outbound,2025-05-16,2025-05-01,Enterprise,999.0,11988.0,true,,18,13082.0,85.4,Healthy,0.6267,95.6,0
+ACC-0013,Arnold Ltd,Manufacturing,21-100,Indonesia,Organic,2025-03-14,2025-03-01,Enterprise,999.0,11988.0,true,,20,6780.0,83.3,Healthy,0.8133,71.0,0
+ACC-0014,"Mcclure, Ward and Lee",EdTech,1-20,Indonesia,Organic,2025-04-19,2025-04-01,Starter,0.0,0.0,false,2025-07-01,3,297.0,16.6,At Risk,0.2,27.4,3
+ACC-0015,Williams and Sons,E-Commerce,21-100,Indonesia,Outbound,2025-04-22,2025-04-01,Starter,99.0,1188.0,true,,19,4881.0,85.1,Healthy,0.8,77.3,0
+ACC-0016,Galloway-Wyatt,Manufacturing,1-20,Indonesia,Paid Ads,2025-08-21,2025-08-01,Starter,0.0,0.0,false,2026-06-01,10,990.0,19.4,At Risk,0.2,35.5,2
+ACC-0017,James Group,Manufacturing,21-100,Indonesia,Outbound,2025-01-26,2025-01-01,Starter,99.0,1188.0,true,,22,5778.0,87.6,Healthy,0.8,84.7,0
+ACC-0018,"Flowers, Martin and Kelly",FinTech,21-100,Malaysia,Outbound,2024-11-18,2024-11-01,Enterprise,999.0,11988.0,true,,24,20476.0,74.5,Healthy,0.6,67.1,0
+ACC-0019,"Adams, Zuniga and Wong",E-Commerce,1-20,Singapore,Organic,2024-11-14,2024-11-01,Growth,299.0,3588.0,true,,24,2776.0,88.5,Healthy,0.9,77.2,0
+ACC-0020,"Reid, Ferguson and Sanchez",Logistics,1-20,Singapore,Paid Ads,2026-06-03,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,84.7,Healthy,0.8,76.3,0
+ACC-0021,Gray-Mayo,Healthcare,1-20,Singapore,Paid Ads,2026-08-13,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,56.3,Needs Attention,0.6,86.7,1
+ACC-0022,"Watts, Robinson and Nguyen",FinTech,100+,Indonesia,Partner,2025-08-20,2025-08-01,Enterprise,999.0,11988.0,true,,15,14985.0,82.0,Healthy,0.8133,67.2,0
+ACC-0023,Perez Inc,E-Commerce,1-20,Indonesia,Outbound,2025-03-13,2025-03-01,Starter,0.0,0.0,false,2026-04-01,13,1287.0,21.4,At Risk,0.2,41.2,2
+ACC-0024,Morales-Jones,E-Commerce,21-100,Malaysia,Organic,2025-03-12,2025-03-01,Enterprise,999.0,11988.0,true,,20,12280.0,84.8,Healthy,0.7467,82.0,0
+ACC-0025,"Walter, Edwards and Rios",E-Commerce,1-20,Singapore,Paid Ads,2024-11-12,2024-11-01,Starter,0.0,0.0,false,2025-08-01,9,891.0,33.3,At Risk,0.2,32.4,1
+ACC-0026,Wilkerson-Day,E-Commerce,21-100,Singapore,Outbound,2024-11-25,2024-11-01,Growth,299.0,3588.0,true,,24,7176.0,77.9,Healthy,0.6,76.8,0
+ACC-0027,Baker and Sons,EdTech,100+,Malaysia,Paid Ads,2025-01-20,2025-01-01,Enterprise,0.0,0.0,false,2025-04-01,3,2997.0,20.9,At Risk,0.24,21.4,1
+ACC-0028,"Hoffman, Baker and Richards",Manufacturing,1-20,Vietnam,Paid Ads,2025-03-17,2025-03-01,Starter,0.0,0.0,false,2025-04-01,1,99.0,29.4,At Risk,0.2,21.1,1
+ACC-0029,"Ross, Robinson and Bright",FinTech,1-20,Malaysia,Outbound,2025-01-17,2025-01-01,Starter,0.0,0.0,false,2025-03-01,2,198.0,18.9,At Risk,0.2,34.1,3
+ACC-0030,"Snyder, Campos and Callahan",Manufacturing,21-100,Singapore,Partner,2026-02-24,2026-02-01,Growth,299.0,3588.0,true,,9,2691.0,84.7,Healthy,0.9,66.4,0
+ACC-0031,Burton Ltd,FinTech,1-20,Indonesia,Organic,2025-03-02,2025-03-01,Starter,0.0,0.0,false,2025-05-01,2,198.0,14.3,At Risk,0.2,20.9,3
+ACC-0032,Carlson-Cruz,EdTech,21-100,Malaysia,Paid Ads,2025-02-26,2025-02-01,Enterprise,0.0,0.0,false,2026-10-01,20,11580.0,26.5,At Risk,0.2133,40.2,1
+ACC-0033,"Ferrell, Rice and Maddox",E-Commerce,100+,Singapore,Paid Ads,2025-04-19,2025-04-01,Enterprise,999.0,11988.0,true,,19,18981.0,93.9,Healthy,0.8667,95.8,0
+ACC-0034,Frazier Inc,Logistics,1-20,Malaysia,Outbound,2025-11-24,2025-11-01,Starter,99.0,1188.0,true,,12,1188.0,76.2,Healthy,0.6,72.1,0
+ACC-0035,"Dyer, Potter and Mack",Healthcare,1-20,Malaysia,Paid Ads,2026-04-12,2026-04-01,Growth,0.0,0.0,false,2026-09-01,5,895.0,20.2,At Risk,0.15,42.8,2
+ACC-0036,Rodriguez-Graham,Manufacturing,21-100,Indonesia,Outbound,2025-09-08,2025-09-01,Starter,99.0,1188.0,true,,14,2386.0,72.7,Healthy,0.6,62.1,0
+ACC-0037,Smith-Bowen,Manufacturing,1-20,Vietnam,Paid Ads,2026-02-26,2026-02-01,Starter,0.0,0.0,false,2026-05-01,3,297.0,20.2,At Risk,0.2,23.4,1
+ACC-0038,"Baker, Mason and White",EdTech,21-100,Thailand,Outbound,2025-03-25,2025-03-01,Growth,299.0,3588.0,true,,20,5980.0,67.8,Needs Attention,0.75,75.8,1
+ACC-0039,Harrell LLC,Manufacturing,21-100,Thailand,Partner,2026-07-19,2026-07-01,Growth,299.0,3588.0,true,,4,1196.0,82.2,Healthy,0.8,69.1,0
+ACC-0040,"Romero, Gonzalez and Brooks",Logistics,1-20,Indonesia,Paid Ads,2025-11-07,2025-11-01,Starter,0.0,0.0,false,2026-02-01,3,297.0,21.9,At Risk,0.2,42.5,2
+ACC-0041,Ryan PLC,Logistics,1-20,Singapore,Outbound,2025-06-08,2025-06-01,Starter,99.0,1188.0,true,,17,1683.0,81.7,Healthy,0.8,67.7,0
+ACC-0042,George Group,E-Commerce,1-20,Singapore,Organic,2026-01-16,2026-01-01,Starter,0.0,0.0,false,2026-07-01,6,594.0,15.6,At Risk,0.2,24.5,2
+ACC-0043,Rodriguez LLC,E-Commerce,21-100,Singapore,Organic,2026-05-13,2026-05-01,Growth,299.0,3588.0,true,,6,994.0,94.7,Healthy,0.9,94.8,0
+ACC-0044,Allen-Allen,E-Commerce,21-100,Indonesia,Organic,2025-09-20,2025-09-01,Enterprise,999.0,11988.0,true,,14,12586.0,80.0,Healthy,0.6667,76.2,0
+ACC-0045,"Arroyo, Miller and Tucker",Logistics,1-20,Indonesia,Outbound,2025-08-13,2025-08-01,Starter,99.0,1188.0,true,,15,1485.0,85.4,Healthy,0.8,78.2,0
+ACC-0046,Spence PLC,Logistics,1-20,Malaysia,Outbound,2026-06-18,2026-06-01,Starter,0.0,0.0,false,2026-09-01,3,297.0,20.0,At Risk,0.2,37.2,2
+ACC-0047,Anderson Group,Manufacturing,21-100,Singapore,Organic,2025-12-24,2025-12-01,Enterprise,999.0,11988.0,true,,11,4689.0,83.1,Healthy,0.8133,70.3,0
+ACC-0048,"Martin, Rose and Obrien",EdTech,1-20,Indonesia,Paid Ads,2025-08-26,2025-08-01,Growth,0.0,0.0,false,2026-10-01,14,1786.0,16.8,At Risk,0.15,33.0,2
+ACC-0049,Hickman Ltd,EdTech,1-20,Singapore,Organic,2025-08-13,2025-08-01,Starter,0.0,0.0,false,2026-08-01,12,1188.0,31.9,At Risk,0.2,28.4,1
+ACC-0050,"Harris, Collins and Carney",E-Commerce,1-20,Indonesia,Paid Ads,2025-07-03,2025-07-01,Starter,99.0,1188.0,true,,16,1584.0,90.2,Healthy,0.8,91.9,0
+ACC-0051,"Brooks, Lam and Hayes",E-Commerce,1-20,Indonesia,Paid Ads,2026-05-06,2026-05-01,Starter,0.0,0.0,false,2026-06-01,1,99.0,24.3,At Risk,0.2,35.1,1
+ACC-0052,Walker LLC,E-Commerce,21-100,Singapore,Outbound,2024-11-17,2024-11-01,Enterprise,999.0,11988.0,true,,24,7876.0,85.1,Healthy,0.72,85.3,0
+ACC-0053,Chapman and Sons,Logistics,100+,Indonesia,Partner,2025-01-11,2025-01-01,Enterprise,999.0,11988.0,true,,22,21978.0,92.4,Healthy,0.88,90.4,0
+ACC-0054,"Robinson, Jones and Welch",EdTech,100+,Singapore,Organic,2026-07-20,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,83.8,Healthy,0.8133,72.4,0
+ACC-0055,Jones Inc,Manufacturing,21-100,Indonesia,Paid Ads,2026-01-12,2026-01-01,Enterprise,999.0,11988.0,true,,10,7190.0,87.3,Healthy,0.7467,89.1,0
+ACC-0056,Jones-Young,FinTech,21-100,Malaysia,Organic,2026-08-21,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,91.0,Healthy,0.9,84.4,0
+ACC-0057,"Washington, Ryan and Cummings",E-Commerce,21-100,Vietnam,Organic,2025-03-09,2025-03-01,Enterprise,999.0,11988.0,true,,20,15080.0,82.8,Healthy,0.6267,88.1,0
+ACC-0058,"Johnston, Sanchez and Kennedy",E-Commerce,21-100,Philippines,Paid Ads,2025-03-06,2025-03-01,Growth,0.0,0.0,false,2025-08-01,5,1495.0,53.8,Needs Attention,0.25,43.0,0
+ACC-0059,Lee-Davis,FinTech,100+,Indonesia,Organic,2025-12-15,2025-12-01,Enterprise,999.0,11988.0,true,,11,10989.0,80.7,Healthy,0.6533,79.5,0
+ACC-0060,Gomez-Jenkins,E-Commerce,21-100,Indonesia,Paid Ads,2026-06-24,2026-06-01,Growth,299.0,3588.0,true,,5,1495.0,82.0,Healthy,0.75,73.7,0
+ACC-0061,"Brown, Valdez and Lucas",FinTech,21-100,Singapore,Organic,2026-03-14,2026-03-01,Enterprise,999.0,11988.0,true,,8,3792.0,77.3,Healthy,0.6,75.1,0
+ACC-0062,Powell LLC,Manufacturing,1-20,Indonesia,Paid Ads,2026-04-03,2026-04-01,Starter,0.0,0.0,false,2026-10-01,6,594.0,44.9,At Risk,0.2,22.7,0
+ACC-0063,Wright and Sons,Healthcare,1-20,Thailand,Paid Ads,2026-03-22,2026-03-01,Starter,99.0,1188.0,true,,8,792.0,83.5,Healthy,0.8,72.8,0
+ACC-0064,"West, Henderson and Ramirez",E-Commerce,100+,Singapore,Outbound,2024-11-12,2024-11-01,Enterprise,999.0,11988.0,true,,24,23976.0,89.6,Healthy,0.9067,79.6,0
+ACC-0065,Baxter Inc,EdTech,21-100,Malaysia,Paid Ads,2026-01-08,2026-01-01,Growth,299.0,3588.0,true,,10,2990.0,91.5,Healthy,0.95,80.8,0
+ACC-0066,Morton-Chase,Healthcare,1-20,Malaysia,Outbound,2026-07-07,2026-07-01,Starter,99.0,1188.0,true,,4,396.0,76.7,Healthy,0.6,73.5,0
+ACC-0067,Williams PLC,Logistics,100+,Indonesia,Outbound,2025-08-25,2025-08-01,Enterprise,999.0,11988.0,true,,15,14985.0,86.9,Healthy,0.9067,71.8,0
+ACC-0068,Novak and Sons,Logistics,21-100,Singapore,Organic,2025-07-19,2025-07-01,Growth,0.0,0.0,false,2026-04-01,9,2691.0,33.7,At Risk,0.3,23.5,1
+ACC-0069,Russell Group,E-Commerce,1-20,Indonesia,Paid Ads,2026-04-07,2026-04-01,Starter,99.0,1188.0,true,,7,693.0,90.9,Healthy,0.8,94.0,0
+ACC-0070,Hancock Inc,Manufacturing,21-100,Indonesia,Paid Ads,2025-04-14,2025-04-01,Enterprise,999.0,11988.0,true,,19,14081.0,78.8,Healthy,0.6133,78.0,0
+ACC-0071,Gray Group,Manufacturing,1-20,Indonesia,Partner,2026-08-15,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,83.0,Healthy,0.6,91.5,0
+ACC-0072,House-Glover,E-Commerce,1-20,Vietnam,Paid Ads,2026-03-24,2026-03-01,Starter,0.0,0.0,false,2026-09-01,6,594.0,19.8,At Risk,0.2,22.3,1
+ACC-0073,Henderson-Bernard,E-Commerce,1-20,Malaysia,Paid Ads,2025-09-13,2025-09-01,Starter,99.0,1188.0,true,,14,1386.0,78.2,Healthy,0.6,77.8,0
+ACC-0074,"Stanley, Tucker and Lee",Healthcare,100+,Malaysia,Partner,2026-07-01,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,61.0,Needs Attention,0.8267,77.2,1
+ACC-0075,Novak PLC,E-Commerce,100+,Malaysia,Outbound,2025-07-17,2025-07-01,Enterprise,999.0,11988.0,true,,16,15984.0,79.2,Healthy,0.68,72.6,0
+ACC-0076,"Daniels, Adkins and Brown",Manufacturing,21-100,Indonesia,Outbound,2025-01-06,2025-01-01,Growth,0.0,0.0,false,2025-02-01,1,299.0,19.8,At Risk,0.3,26.5,3
+ACC-0077,"Woods, Calhoun and Schmidt",Logistics,1-20,Philippines,Organic,2025-09-10,2025-09-01,Starter,99.0,1188.0,true,,14,1386.0,73.0,Healthy,0.6,62.8,0
+ACC-0078,Yu Inc,E-Commerce,1-20,Thailand,Organic,2025-01-20,2025-01-01,Enterprise,999.0,11988.0,true,,22,14178.0,76.4,Healthy,0.64,68.6,0
+ACC-0079,Jones Inc,E-Commerce,21-100,Indonesia,Organic,2025-03-24,2025-03-01,Growth,0.0,0.0,false,2025-04-01,1,299.0,17.1,At Risk,0.2,28.9,3
+ACC-0080,"Hensley, Powell and David",Manufacturing,1-20,Indonesia,Paid Ads,2025-12-24,2025-12-01,Starter,0.0,0.0,false,2026-03-01,3,297.0,46.9,Needs Attention,0.2,28.4,0
+ACC-0081,"Sanchez, Wheeler and Harvey",E-Commerce,21-100,Malaysia,Partner,2025-02-11,2025-02-01,Growth,299.0,3588.0,true,,21,16779.0,93.7,Healthy,0.9,92.1,0
+ACC-0082,Sandoval-Cunningham,Manufacturing,1-20,Indonesia,Paid Ads,2026-01-25,2026-01-01,Starter,99.0,1188.0,true,,10,990.0,79.8,Healthy,0.8,62.4,0
+ACC-0083,Donovan-Harris,EdTech,21-100,Malaysia,Partner,2024-12-25,2024-12-01,Enterprise,999.0,11988.0,true,,23,18077.0,89.6,Healthy,0.9333,77.0,0
+ACC-0084,"Edwards, Baker and Anderson",FinTech,1-20,Malaysia,Outbound,2025-08-20,2025-08-01,Starter,0.0,0.0,false,2025-09-01,1,99.0,37.1,At Risk,0.2,43.2,1
+ACC-0085,"Evans, Stewart and Walton",Manufacturing,100+,Indonesia,Outbound,2025-03-22,2025-03-01,Enterprise,0.0,0.0,false,2026-02-01,11,10989.0,35.0,At Risk,0.1733,39.9,1
+ACC-0086,Smith PLC,E-Commerce,21-100,Indonesia,Organic,2025-11-14,2025-11-01,Growth,0.0,0.0,false,2026-06-01,7,2093.0,18.0,At Risk,0.25,26.5,3
+ACC-0087,"Ferrell, Jones and Lewis",Manufacturing,21-100,Indonesia,Outbound,2025-05-10,2025-05-01,Starter,99.0,1188.0,true,,18,2982.0,88.3,Healthy,0.8,86.7,0
+ACC-0088,Anderson-Bailey,Manufacturing,1-20,Indonesia,Outbound,2025-10-04,2025-10-01,Starter,0.0,0.0,false,2026-08-01,10,990.0,37.5,At Risk,0.2,44.4,1
+ACC-0089,Suarez LLC,Manufacturing,21-100,Singapore,Organic,2025-05-24,2025-05-01,Enterprise,999.0,11988.0,true,,18,8182.0,87.0,Healthy,0.8533,77.6,0
+ACC-0090,Moore-Bass,Logistics,21-100,Indonesia,Outbound,2026-03-21,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,73.7,Healthy,0.6,64.9,0
+ACC-0091,"Turner, Riggs and Roman",E-Commerce,100+,Malaysia,Outbound,2025-01-16,2025-01-01,Enterprise,999.0,11988.0,true,,22,21978.0,82.6,Healthy,0.6133,89.0,0
+ACC-0092,"Smith, Montoya and Evans",EdTech,100+,Malaysia,Outbound,2024-11-09,2024-11-01,Starter,0.0,0.0,false,2026-07-01,20,3080.0,27.5,At Risk,0.2,44.4,1
+ACC-0093,"Garcia, Humphrey and Baker",E-Commerce,1-20,Thailand,Paid Ads,2025-12-06,2025-12-01,Starter,99.0,1188.0,true,,11,1089.0,82.6,Healthy,0.6,90.3,0
+ACC-0094,Newton and Sons,E-Commerce,21-100,Singapore,Partner,2026-06-24,2026-06-01,Growth,299.0,3588.0,true,,5,1495.0,83.9,Healthy,0.6,94.1,0
+ACC-0095,Campbell-Clark,Healthcare,1-20,Singapore,Organic,2025-07-24,2025-07-01,Enterprise,999.0,11988.0,true,,16,5184.0,80.6,Healthy,0.64,80.5,0
+ACC-0096,Harris-Walters,E-Commerce,1-20,Singapore,Organic,2025-08-21,2025-08-01,Enterprise,999.0,11988.0,true,,15,7385.0,93.1,Healthy,0.92,88.4,0
+ACC-0097,Wagner-King,Healthcare,21-100,Indonesia,Paid Ads,2025-02-04,2025-02-01,Enterprise,999.0,11988.0,true,,21,18179.0,78.1,Healthy,0.7333,64.2,0
+ACC-0098,Davis Group,FinTech,1-20,Indonesia,Organic,2024-12-17,2024-12-01,Growth,0.0,0.0,false,2026-08-01,20,4180.0,46.7,Needs Attention,0.25,22.6,0
+ACC-0099,Williams-Cook,Healthcare,1-20,Indonesia,Partner,2026-08-07,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,84.8,Healthy,0.8,76.7,0
+ACC-0100,Walsh LLC,Healthcare,1-20,Vietnam,Organic,2025-10-17,2025-10-01,Growth,299.0,3588.0,true,,13,3287.0,83.1,Healthy,0.7,81.6,0
+ACC-0101,Figueroa PLC,Healthcare,100+,Malaysia,Organic,2026-06-12,2026-06-01,Enterprise,999.0,11988.0,true,,5,4995.0,89.2,Healthy,0.9067,78.6,0
+ACC-0102,"Patterson, Smith and Jones",Logistics,1-20,Singapore,Organic,2026-04-10,2026-04-01,Starter,99.0,1188.0,true,,7,693.0,88.8,Healthy,0.8,88.1,0
+ACC-0103,"Mckee, Gardner and Davenport",E-Commerce,21-100,Malaysia,Paid Ads,2025-04-20,2025-04-01,Enterprise,999.0,11988.0,true,,19,7081.0,90.4,Healthy,0.9067,81.8,0
+ACC-0104,"Tran, Jordan and Williams",Manufacturing,100+,Indonesia,Partner,2025-07-04,2025-07-01,Enterprise,999.0,11988.0,true,,16,15984.0,77.1,Healthy,0.64,70.5,0
+ACC-0105,Nolan-Flynn,E-Commerce,1-20,Singapore,Paid Ads,2025-05-16,2025-05-01,Starter,0.0,0.0,false,2026-08-01,15,1485.0,14.7,At Risk,0.2,22.0,2
+ACC-0106,Nolan and Sons,EdTech,1-20,Philippines,Outbound,2025-10-11,2025-10-01,Starter,0.0,0.0,false,2025-11-01,1,99.0,20.3,At Risk,0.2,37.9,2
+ACC-0107,"Wright, Garcia and Deleon",E-Commerce,21-100,Indonesia,Organic,2025-02-07,2025-02-01,Growth,299.0,3588.0,true,,21,6279.0,84.5,Healthy,0.9,65.7,0
+ACC-0108,Dickson-Brady,FinTech,1-20,Singapore,Paid Ads,2026-04-15,2026-04-01,Starter,0.0,0.0,false,2026-07-01,3,297.0,27.3,At Risk,0.2,43.6,1
+ACC-0109,Hancock and Sons,E-Commerce,21-100,Singapore,Outbound,2025-05-07,2025-05-01,Enterprise,999.0,11988.0,true,,18,6782.0,88.1,Healthy,0.96,69.9,0
+ACC-0110,Johnson-Doyle,Healthcare,100+,Indonesia,Organic,2025-08-19,2025-08-01,Enterprise,999.0,11988.0,true,,15,14985.0,92.5,Healthy,0.9467,83.8,0
+ACC-0111,Patton-Jenkins,FinTech,1-20,Indonesia,Paid Ads,2026-01-19,2026-01-01,Starter,0.0,0.0,false,2026-04-01,3,297.0,32.7,At Risk,0.2,30.6,1
+ACC-0112,"Shields, Cochran and Adams",EdTech,21-100,Indonesia,Outbound,2025-11-03,2025-11-01,Growth,0.0,0.0,false,2026-09-01,10,2990.0,19.6,At Risk,0.15,40.9,2
+ACC-0113,"Rodriguez, Brennan and Garrison",E-Commerce,21-100,Indonesia,Partner,2026-05-11,2026-05-01,Growth,299.0,3588.0,true,,6,1794.0,82.8,Healthy,0.7,80.8,0
+ACC-0114,Gonzalez Group,FinTech,1-20,Indonesia,Organic,2025-04-17,2025-04-01,Starter,0.0,0.0,false,2025-07-01,3,297.0,24.2,At Risk,0.2,34.8,1
+ACC-0115,Torres-Pope,Healthcare,1-20,Indonesia,Organic,2025-03-14,2025-03-01,Starter,0.0,0.0,false,2025-06-01,3,297.0,15.4,At Risk,0.2,24.1,2
+ACC-0116,Walker Ltd,Logistics,1-20,Singapore,Paid Ads,2025-01-04,2025-01-01,Starter,99.0,1188.0,true,,22,2178.0,62.8,Needs Attention,0.8,85.1,1
+ACC-0117,Ross LLC,Logistics,1-20,Indonesia,Paid Ads,2025-06-15,2025-06-01,Starter,0.0,0.0,false,2025-09-01,3,297.0,14.7,At Risk,0.2,22.0,2
+ACC-0118,Rasmussen LLC,EdTech,1-20,Indonesia,Outbound,2026-07-24,2026-07-01,Starter,0.0,0.0,false,2026-10-01,3,297.0,30.4,At Risk,0.2,23.9,1
+ACC-0119,May-Ross,Manufacturing,100+,Philippines,Outbound,2026-07-01,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,88.3,Healthy,0.8133,85.2,0
+ACC-0120,"Rivera, Johnson and Wiley",E-Commerce,1-20,Indonesia,Paid Ads,2026-07-26,2026-07-01,Starter,99.0,1188.0,true,,4,396.0,91.5,Healthy,0.8,95.6,0
+ACC-0121,White-Estes,FinTech,100+,Philippines,Partner,2025-04-15,2025-04-01,Enterprise,999.0,11988.0,true,,19,18981.0,82.7,Healthy,0.6933,81.1,0
+ACC-0122,Johnson-Carlson,Healthcare,21-100,Vietnam,Outbound,2026-08-22,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,79.9,Healthy,0.6,82.7,0
+ACC-0123,Chandler-Edwards,E-Commerce,21-100,Indonesia,Outbound,2025-01-20,2025-01-01,Starter,0.0,0.0,false,2026-03-01,14,2786.0,23.7,At Risk,0.2,33.3,1
+ACC-0124,"Joyce, Wilson and Lam",Logistics,1-20,Singapore,Paid Ads,2025-09-15,2025-09-01,Starter,0.0,0.0,false,2026-04-01,7,693.0,22.9,At Risk,0.2,31.0,1
+ACC-0125,Scott Ltd,Healthcare,100+,Thailand,Paid Ads,2026-01-13,2026-01-01,Enterprise,999.0,11988.0,true,,10,9990.0,87.2,Healthy,0.7067,92.9,0
+ACC-0126,Smith-Frost,FinTech,21-100,Indonesia,Organic,2026-06-24,2026-06-01,Starter,99.0,1188.0,true,,5,1095.0,88.2,Healthy,0.8,86.2,0
+ACC-0127,"Mcdaniel, Bentley and Mclaughlin",Manufacturing,21-100,Singapore,Paid Ads,2026-08-19,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,86.6,Healthy,0.8,81.6,0
+ACC-0128,Diaz Inc,E-Commerce,21-100,Singapore,Organic,2026-08-15,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,80.3,Healthy,0.6,83.8,0
+ACC-0129,"Mccall, Hanson and Alvarado",E-Commerce,21-100,Indonesia,Organic,2026-04-04,2026-04-01,Growth,299.0,3588.0,true,,7,2093.0,95.2,Healthy,0.95,91.2,0
+ACC-0130,Cortez LLC,FinTech,21-100,Indonesia,Paid Ads,2025-02-13,2025-02-01,Starter,0.0,0.0,false,2025-09-01,7,1293.0,22.7,At Risk,0.2,44.9,2
+ACC-0131,"Parker, Ortiz and Powell",FinTech,100+,Thailand,Organic,2026-03-23,2026-03-01,Enterprise,999.0,11988.0,true,,8,7992.0,81.5,Healthy,0.6667,80.6,0
+ACC-0132,Spencer-Lee,Logistics,1-20,Singapore,Organic,2024-12-20,2024-12-01,Starter,0.0,0.0,false,2025-11-01,11,1089.0,22.6,At Risk,0.2,44.6,2
+ACC-0133,"Bentley, Byrd and Orr",Healthcare,1-20,Malaysia,Paid Ads,2024-11-19,2024-11-01,Starter,0.0,0.0,false,2025-03-01,4,396.0,50.0,Needs Attention,0.2,37.0,0
+ACC-0134,"Carroll, Sullivan and Bass",EdTech,100+,Malaysia,Partner,2025-12-03,2025-12-01,Enterprise,999.0,11988.0,true,,11,10989.0,87.1,Healthy,0.7333,89.8,0
+ACC-0135,Mitchell-Jordan,Healthcare,21-100,Vietnam,Partner,2025-06-02,2025-06-01,Enterprise,999.0,11988.0,true,,17,10683.0,91.7,Healthy,0.8267,93.7,0
+ACC-0136,"Lawson, Morris and Ramos",E-Commerce,1-20,Indonesia,Paid Ads,2025-06-24,2025-06-01,Starter,99.0,1188.0,true,,17,1683.0,76.7,Healthy,0.6,73.5,0
+ACC-0137,"Lewis, Kennedy and Santana",Manufacturing,21-100,Thailand,Paid Ads,2025-12-13,2025-12-01,Enterprise,999.0,11988.0,true,,11,9589.0,85.8,Healthy,0.7067,88.7,0
+ACC-0138,"Jackson, Miller and Robertson",E-Commerce,21-100,Singapore,Paid Ads,2025-10-12,2025-10-01,Growth,0.0,0.0,false,2026-08-01,10,2990.0,20.1,At Risk,0.15,28.0,1
+ACC-0139,"Harvey, Davis and Crane",Logistics,21-100,Indonesia,Outbound,2025-08-24,2025-08-01,Starter,0.0,0.0,false,2025-11-01,3,697.0,14.6,At Risk,0.2,21.6,2
+ACC-0140,Chambers and Sons,Logistics,1-20,Philippines,Outbound,2025-02-16,2025-02-01,Starter,0.0,0.0,false,2026-07-01,17,1683.0,21.6,At Risk,0.2,27.5,1
+ACC-0141,Hernandez Inc,E-Commerce,100+,Indonesia,Partner,2025-09-15,2025-09-01,Enterprise,999.0,11988.0,true,,14,13986.0,94.2,Healthy,0.9333,90.2,0
+ACC-0142,Riggs PLC,E-Commerce,1-20,Indonesia,Paid Ads,2026-03-05,2026-03-01,Starter,0.0,0.0,false,2026-06-01,3,297.0,20.5,At Risk,0.2,38.7,3
+ACC-0143,Gibson Ltd,Manufacturing,1-20,Indonesia,Outbound,2026-02-13,2026-02-01,Starter,99.0,1188.0,true,,9,1091.0,74.5,Healthy,0.6,67.2,0
+ACC-0144,"Lee, Horton and Snyder",Healthcare,1-20,Malaysia,Outbound,2025-04-22,2025-04-01,Starter,0.0,0.0,false,2025-06-01,2,198.0,35.5,At Risk,0.2,38.6,1
+ACC-0145,Hernandez Ltd,E-Commerce,1-20,Singapore,Outbound,2025-11-19,2025-11-01,Starter,99.0,1188.0,true,,12,1188.0,86.8,Healthy,0.8,82.2,0
+ACC-0146,Stafford Inc,Manufacturing,21-100,Indonesia,Paid Ads,2025-12-16,2025-12-01,Enterprise,999.0,11988.0,true,,11,8189.0,82.5,Healthy,0.6533,84.6,0
+ACC-0147,Robinson-Brock,EdTech,21-100,Indonesia,Outbound,2025-01-14,2025-01-01,Growth,0.0,0.0,false,2025-05-01,4,1196.0,21.1,At Risk,0.25,35.4,2
+ACC-0148,"Holmes, Williams and Wright",Manufacturing,21-100,Vietnam,Paid Ads,2025-08-25,2025-08-01,Growth,299.0,3588.0,true,,15,4485.0,82.3,Healthy,0.8,69.5,0
+ACC-0149,Bryant Group,E-Commerce,1-20,Indonesia,Paid Ads,2025-05-18,2025-05-01,Starter,0.0,0.0,false,2025-10-01,5,495.0,20.9,At Risk,0.2,25.4,1
+ACC-0150,"Schmidt, Hansen and Stewart",Manufacturing,21-100,Indonesia,Outbound,2025-11-26,2025-11-01,Growth,0.0,0.0,false,2025-12-01,1,299.0,15.9,At Risk,0.25,20.5,3
+ACC-0151,Salazar-Ball,FinTech,1-20,Philippines,Paid Ads,2025-09-25,2025-09-01,Starter,0.0,0.0,false,2026-06-01,9,891.0,18.7,At Risk,0.2,33.5,2
+ACC-0152,"Simmons, Meadows and Griffin",FinTech,100+,Thailand,Outbound,2026-01-20,2026-01-01,Enterprise,999.0,11988.0,true,,10,9990.0,76.9,Healthy,0.6533,68.7,0
+ACC-0153,Manning Group,Healthcare,1-20,Thailand,Paid Ads,2025-10-09,2025-10-01,Starter,0.0,0.0,false,2025-12-01,2,198.0,27.7,At Risk,0.2,44.8,1
+ACC-0154,Green-Wright,Manufacturing,1-20,Indonesia,Paid Ads,2025-02-16,2025-02-01,Growth,299.0,3588.0,true,,21,3879.0,84.4,Healthy,0.8,75.3,0
+ACC-0155,"Ramirez, Strickland and Washington",FinTech,100+,Indonesia,Outbound,2025-08-02,2025-08-01,Growth,299.0,3588.0,true,,15,10785.0,82.4,Healthy,0.65,84.8,0
+ACC-0156,Hill Inc,Logistics,100+,Singapore,Organic,2025-01-18,2025-01-01,Enterprise,999.0,11988.0,true,,22,21978.0,82.2,Healthy,0.8,69.2,0
+ACC-0157,"Mitchell, Nelson and Flores",Healthcare,1-20,Philippines,Partner,2026-04-07,2026-04-01,Starter,99.0,1188.0,true,,7,693.0,76.0,Healthy,0.6,71.4,0
+ACC-0158,"Miller, Hernandez and Reyes",E-Commerce,100+,Thailand,Outbound,2026-05-21,2026-05-01,Growth,299.0,3588.0,true,,6,5294.0,74.0,Healthy,0.6,65.6,0
+ACC-0159,Mccarthy Inc,Logistics,100+,Indonesia,Outbound,2025-04-26,2025-04-01,Starter,99.0,1188.0,true,,19,6781.0,84.0,Healthy,0.6,94.3,0
+ACC-0160,Russell-Daniels,EdTech,21-100,Philippines,Outbound,2026-02-16,2026-02-01,Growth,299.0,3588.0,true,,9,2691.0,82.8,Healthy,0.8,70.9,0
+ACC-0161,Brown-Wall,EdTech,21-100,Vietnam,Paid Ads,2025-09-05,2025-09-01,Growth,0.0,0.0,false,2026-03-01,6,1794.0,30.9,At Risk,0.25,20.4,1
+ACC-0162,Stein-Silva,EdTech,1-20,Indonesia,Paid Ads,2026-01-16,2026-01-01,Starter,0.0,0.0,false,2026-07-01,6,594.0,22.0,At Risk,0.2,42.8,3
+ACC-0163,"Smith, Gilmore and Johnston",Manufacturing,21-100,Malaysia,Outbound,2026-01-05,2026-01-01,Growth,299.0,3588.0,true,,10,2990.0,84.9,Healthy,0.75,81.9,0
+ACC-0164,Smith-Bell,E-Commerce,21-100,Malaysia,Partner,2024-12-06,2024-12-01,Enterprise,999.0,11988.0,true,,23,18077.0,83.8,Healthy,0.6533,88.3,0
+ACC-0165,Castaneda-Ashley,E-Commerce,1-20,Malaysia,Paid Ads,2025-02-01,2025-02-01,Starter,0.0,0.0,false,2025-03-01,1,99.0,47.4,Needs Attention,0.2,29.8,0
+ACC-0166,Medina-Navarro,FinTech,1-20,Indonesia,Paid Ads,2026-06-22,2026-06-01,Growth,299.0,3588.0,true,,5,895.0,80.4,Healthy,0.8,64.0,0
+ACC-0167,"Hurst, Freeman and Nelson",E-Commerce,21-100,Philippines,Partner,2025-07-24,2025-07-01,Enterprise,999.0,11988.0,true,,16,11784.0,89.0,Healthy,0.7733,91.3,0
+ACC-0168,Johnson-Rogers,E-Commerce,21-100,Philippines,Paid Ads,2024-12-13,2024-12-01,Enterprise,999.0,11988.0,true,,23,21577.0,88.2,Healthy,0.7467,91.5,0
+ACC-0169,"Yates, Ramsey and Pittman",Logistics,21-100,Indonesia,Outbound,2026-04-17,2026-04-01,Growth,0.0,0.0,false,2026-10-01,6,1794.0,34.4,At Risk,0.25,30.5,1
+ACC-0170,Hooper PLC,Healthcare,21-100,Indonesia,Partner,2026-03-13,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,47.8,Needs Attention,0.6,62.2,1
+ACC-0171,Meadows PLC,FinTech,100+,Indonesia,Outbound,2025-05-08,2025-05-01,Growth,0.0,0.0,false,2026-06-01,13,6687.0,24.5,At Risk,0.3,40.0,2
+ACC-0172,"Alvarado, Miller and Patterson",Manufacturing,21-100,Malaysia,Organic,2026-05-21,2026-05-01,Enterprise,999.0,11988.0,true,,6,3894.0,82.2,Healthy,0.6133,87.9,0
+ACC-0173,White-Green,EdTech,21-100,Malaysia,Paid Ads,2024-11-26,2024-11-01,Growth,0.0,0.0,false,2025-12-01,13,3887.0,27.5,At Risk,0.3,34.4,1
+ACC-0174,Lewis-Murphy,Manufacturing,21-100,Indonesia,Organic,2026-05-12,2026-05-01,Enterprise,999.0,11988.0,true,,6,3894.0,83.4,Healthy,0.6933,83.1,0
+ACC-0175,Ramirez-Bean,Manufacturing,21-100,Singapore,Outbound,2026-05-24,2026-05-01,Enterprise,999.0,11988.0,true,,6,4594.0,79.6,Healthy,0.64,77.7,0
+ACC-0176,King-Miller,FinTech,21-100,Philippines,Paid Ads,2025-04-07,2025-04-01,Growth,0.0,0.0,false,2025-05-01,1,299.0,22.3,At Risk,0.3,33.8,2
+ACC-0177,Curry Inc,FinTech,21-100,Vietnam,Partner,2025-07-05,2025-07-01,Enterprise,999.0,11988.0,true,,16,13184.0,91.1,Healthy,0.96,78.5,0
+ACC-0178,Walker-Jones,Healthcare,21-100,Vietnam,Organic,2025-01-06,2025-01-01,Enterprise,999.0,11988.0,true,,22,19178.0,79.8,Healthy,0.64,78.3,0
+ACC-0179,"Williams, Johnson and Wright",Healthcare,1-20,Vietnam,Paid Ads,2025-06-20,2025-06-01,Starter,0.0,0.0,false,2025-09-01,3,297.0,35.1,At Risk,0.2,37.5,1
+ACC-0180,Howell and Sons,Manufacturing,1-20,Singapore,Partner,2025-02-10,2025-02-01,Starter,99.0,1188.0,true,,21,2679.0,90.5,Healthy,0.8,92.8,0
+ACC-0181,Wells Inc,FinTech,1-20,Singapore,Paid Ads,2026-06-04,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,75.7,Healthy,0.6,70.7,0
+ACC-0182,"Gould, Marshall and Scott",Logistics,1-20,Indonesia,Paid Ads,2026-05-10,2026-05-01,Starter,0.0,0.0,false,2026-08-01,3,297.0,44.1,At Risk,0.2,20.3,0
+ACC-0183,Jackson-Lawson,Logistics,21-100,Indonesia,Outbound,2026-07-23,2026-07-01,Growth,299.0,3588.0,true,,4,1196.0,80.8,Healthy,0.65,80.1,0
+ACC-0184,"Higgins, Strickland and Martin",Logistics,1-20,Indonesia,Organic,2025-01-23,2025-01-01,Starter,0.0,0.0,false,2025-05-01,4,396.0,15.2,At Risk,0.2,23.3,3
+ACC-0185,Rodriguez-Johnson,EdTech,21-100,Malaysia,Outbound,2026-04-17,2026-04-01,Enterprise,999.0,11988.0,true,,7,4193.0,85.8,Healthy,0.88,71.4,0
+ACC-0186,Johnston-Odonnell,Manufacturing,1-20,Thailand,Paid Ads,2026-07-05,2026-07-01,Starter,99.0,1188.0,true,,4,396.0,51.7,Needs Attention,0.6,73.3,1
+ACC-0187,Sanders-Espinoza,FinTech,21-100,Indonesia,Organic,2026-06-01,2026-06-01,Enterprise,999.0,11988.0,true,,5,2195.0,91.4,Healthy,0.9333,82.2,0
+ACC-0188,Vargas Ltd,FinTech,21-100,Singapore,Outbound,2025-02-03,2025-02-01,Enterprise,0.0,0.0,false,2025-08-01,6,3194.0,17.2,At Risk,0.1733,31.9,2
+ACC-0189,Garcia LLC,FinTech,100+,Singapore,Organic,2026-05-19,2026-05-01,Enterprise,999.0,11988.0,true,,6,5994.0,97.0,Healthy,0.9733,94.0,0
+ACC-0190,"Burke, Martinez and Riggs",Logistics,21-100,Indonesia,Partner,2025-11-01,2025-11-01,Growth,0.0,0.0,false,2026-10-01,11,3289.0,21.1,At Risk,0.2,40.4,2
+ACC-0191,Reed Group,Manufacturing,100+,Malaysia,Organic,2025-09-23,2025-09-01,Enterprise,999.0,11988.0,true,,14,13986.0,81.7,Healthy,0.6133,86.4,0
+ACC-0192,"Wood, Hunter and Peterson",Logistics,1-20,Singapore,Paid Ads,2026-01-02,2026-01-01,Growth,299.0,3588.0,true,,10,1390.0,88.2,Healthy,0.75,91.3,0
+ACC-0193,Short-Garcia,E-Commerce,21-100,Indonesia,Organic,2025-01-19,2025-01-01,Growth,0.0,0.0,false,2026-06-01,17,10683.0,19.0,At Risk,0.2,20.1,1
+ACC-0194,Reid-Poole,Manufacturing,1-20,Indonesia,Partner,2025-12-06,2025-12-01,Growth,299.0,3588.0,true,,11,2289.0,94.4,Healthy,0.9,94.0,0
+ACC-0195,"Hernandez, Thompson and Boyd",Manufacturing,21-100,Philippines,Outbound,2025-08-11,2025-08-01,Growth,299.0,3588.0,true,,15,4485.0,90.9,Healthy,0.9,84.0,0
+ACC-0196,"Nelson, Morton and Medina",FinTech,1-20,Indonesia,Organic,2025-10-16,2025-10-01,Starter,0.0,0.0,false,2026-01-01,3,297.0,51.6,Needs Attention,0.2,41.7,0
+ACC-0197,Marshall-Petersen,Healthcare,1-20,Vietnam,Paid Ads,2026-04-15,2026-04-01,Starter,0.0,0.0,false,2026-10-01,6,594.0,37.5,At Risk,0.2,44.2,1
+ACC-0198,"Adams, Christian and Rivas",E-Commerce,21-100,Malaysia,Paid Ads,2025-09-08,2025-09-01,Growth,0.0,0.0,false,2026-04-01,7,2093.0,20.1,At Risk,0.15,42.5,2
+ACC-0199,Ramirez Group,Manufacturing,21-100,Indonesia,Partner,2025-04-18,2025-04-01,Enterprise,999.0,11988.0,true,,19,8681.0,90.0,Healthy,0.9467,76.8,0
+ACC-0200,Christensen PLC,Logistics,1-20,Indonesia,Paid Ads,2026-02-25,2026-02-01,Starter,99.0,1188.0,true,,9,891.0,82.8,Healthy,0.6,90.8,0
+ACC-0201,"Barnett, Rogers and Snyder",FinTech,21-100,Malaysia,Organic,2025-07-05,2025-07-01,Growth,299.0,3588.0,true,,16,10384.0,91.1,Healthy,0.85,89.7,0
+ACC-0202,White-Lewis,Healthcare,21-100,Indonesia,Paid Ads,2026-08-05,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,84.5,Healthy,0.85,70.8,0
+ACC-0203,Peterson-Beard,E-Commerce,1-20,Philippines,Paid Ads,2024-12-18,2024-12-01,Starter,0.0,0.0,false,2025-02-01,2,198.0,32.9,At Risk,0.2,31.0,1
+ACC-0204,"Beard, Peters and Black",FinTech,1-20,Indonesia,Paid Ads,2025-01-20,2025-01-01,Starter,0.0,0.0,false,2026-06-01,17,1683.0,16.8,At Risk,0.2,27.9,3
+ACC-0205,Miller Ltd,Manufacturing,21-100,Indonesia,Outbound,2025-04-22,2025-04-01,Growth,0.0,0.0,false,2026-03-01,11,3289.0,32.5,At Risk,0.25,25.0,1
+ACC-0206,Freeman-Chang,Manufacturing,100+,Malaysia,Partner,2025-09-01,2025-09-01,Growth,299.0,3588.0,true,,14,9786.0,86.0,Healthy,0.7,89.9,0
+ACC-0207,"Alvarez, Joseph and West",Healthcare,100+,Malaysia,Organic,2025-09-25,2025-09-01,Enterprise,0.0,0.0,false,2026-05-01,8,7992.0,32.9,At Risk,0.1467,36.6,1
+ACC-0208,Davis and Sons,EdTech,100+,Singapore,Outbound,2025-09-20,2025-09-01,Growth,299.0,3588.0,true,,14,13286.0,74.2,Healthy,0.6,66.3,0
+ACC-0209,Holt-Torres,FinTech,100+,Indonesia,Paid Ads,2024-11-03,2024-11-01,Enterprise,999.0,11988.0,true,,24,23976.0,85.5,Healthy,0.7867,79.8,0
+ACC-0210,"Wood, Tran and Cooper",EdTech,21-100,Thailand,Outbound,2025-10-16,2025-10-01,Starter,0.0,0.0,false,2026-06-01,8,1192.0,20.2,At Risk,0.2,23.5,1
+ACC-0211,"Pierce, Bell and Chavez",Logistics,21-100,Philippines,Outbound,2024-12-08,2024-12-01,Growth,0.0,0.0,false,2025-02-01,2,598.0,22.9,At Risk,0.25,40.5,3
+ACC-0212,King-Martinez,Manufacturing,21-100,Thailand,Organic,2024-12-13,2024-12-01,Enterprise,0.0,0.0,false,2025-11-01,11,5389.0,52.4,Needs Attention,0.2533,38.7,0
+ACC-0213,Stewart Ltd,FinTech,21-100,Indonesia,Organic,2025-08-09,2025-08-01,Enterprise,999.0,11988.0,true,,15,10085.0,82.2,Healthy,0.84,65.2,0
+ACC-0214,"Tapia, Vaughn and Lee",EdTech,1-20,Thailand,Partner,2024-11-13,2024-11-01,Starter,0.0,0.0,false,2025-02-01,3,297.0,20.2,At Risk,0.2,23.3,1
+ACC-0215,"Washington, Hardy and Bray",EdTech,1-20,Indonesia,Paid Ads,2026-07-09,2026-07-01,Starter,99.0,1188.0,true,,4,396.0,77.6,Healthy,0.6,75.9,0
+ACC-0216,"Carlson, Hooper and Wall",Healthcare,21-100,Indonesia,Partner,2026-07-20,2026-07-01,Growth,0.0,0.0,false,2026-09-01,2,598.0,50.0,Needs Attention,0.15,42.0,0
+ACC-0217,Perez-White,Healthcare,100+,Indonesia,Outbound,2025-11-02,2025-11-01,Enterprise,999.0,11988.0,true,,12,11988.0,89.4,Healthy,0.8933,80.5,0
+ACC-0218,Erickson and Sons,EdTech,1-20,Vietnam,Paid Ads,2025-11-14,2025-11-01,Starter,0.0,0.0,false,2026-02-01,3,297.0,19.8,At Risk,0.2,36.6,2
+ACC-0219,Williams-Brown,Healthcare,100+,Philippines,Partner,2026-07-14,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,83.1,Healthy,0.68,83.7,0
+ACC-0220,Terry-Martinez,Healthcare,21-100,Indonesia,Paid Ads,2026-02-10,2026-02-01,Starter,0.0,0.0,false,2026-05-01,3,697.0,14.5,At Risk,0.2,21.4,2
+ACC-0221,Garcia-Smith,FinTech,21-100,Indonesia,Paid Ads,2026-01-12,2026-01-01,Growth,0.0,0.0,false,2026-04-01,3,897.0,25.1,At Risk,0.3,27.5,1
+ACC-0222,Harrison-Alexander,Manufacturing,1-20,Vietnam,Paid Ads,2025-02-10,2025-02-01,Starter,99.0,1188.0,true,,21,2079.0,80.9,Healthy,0.8,65.4,0
+ACC-0223,Sheppard LLC,E-Commerce,100+,Indonesia,Partner,2025-02-25,2025-02-01,Enterprise,999.0,11988.0,true,,21,20979.0,83.2,Healthy,0.64,88.0,0
+ACC-0224,Wilson-Jones,EdTech,21-100,Indonesia,Partner,2026-03-04,2026-03-01,Enterprise,999.0,11988.0,true,,8,5192.0,78.6,Healthy,0.6667,72.2,0
+ACC-0225,Jones-Soto,E-Commerce,21-100,Malaysia,Outbound,2025-05-24,2025-05-01,Growth,0.0,0.0,false,2026-02-01,9,2691.0,18.8,At Risk,0.15,38.7,3
+ACC-0226,Hernandez PLC,E-Commerce,1-20,Indonesia,Paid Ads,2026-06-15,2026-06-01,Starter,0.0,0.0,false,2026-08-01,2,198.0,20.0,At Risk,0.2,22.8,1
+ACC-0227,Miller-Wright,EdTech,1-20,Malaysia,Paid Ads,2026-02-08,2026-02-01,Starter,0.0,0.0,false,2026-04-01,2,198.0,45.4,Needs Attention,0.2,24.0,0
+ACC-0228,"Duran, Obrien and Gibbs",FinTech,21-100,Singapore,Partner,2025-01-05,2025-01-01,Enterprise,999.0,11988.0,true,,22,17778.0,86.4,Healthy,0.7733,83.7,0
+ACC-0229,Rowe Group,Manufacturing,1-20,Philippines,Paid Ads,2026-06-18,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,84.0,Healthy,0.8,74.2,0
+ACC-0230,Kerr-Evans,EdTech,21-100,Thailand,Paid Ads,2026-04-07,2026-04-01,Growth,0.0,0.0,false,2026-08-01,4,1196.0,34.2,At Risk,0.2,34.9,1
+ACC-0231,"Branch, Torres and Oliver",Logistics,1-20,Indonesia,Outbound,2026-03-21,2026-03-01,Starter,0.0,0.0,false,2026-04-01,1,99.0,14.4,At Risk,0.2,21.2,3
+ACC-0232,"Choi, Garcia and Farmer",Healthcare,21-100,Indonesia,Organic,2025-10-16,2025-10-01,Growth,0.0,0.0,false,2026-04-01,6,1794.0,34.4,At Risk,0.25,30.5,1
+ACC-0233,"Clark, Guerrero and Moore",Logistics,21-100,Indonesia,Outbound,2026-02-11,2026-02-01,Growth,0.0,0.0,false,2026-04-01,2,598.0,21.3,At Risk,0.2,26.7,1
+ACC-0234,Arnold and Sons,EdTech,21-100,Indonesia,Outbound,2026-01-09,2026-01-01,Growth,0.0,0.0,false,2026-03-01,2,598.0,23.4,At Risk,0.25,41.9,2
+ACC-0235,Ortiz Ltd,Healthcare,21-100,Vietnam,Partner,2025-05-18,2025-05-01,Enterprise,999.0,11988.0,true,,18,14482.0,84.1,Healthy,0.8933,65.1,0
+ACC-0236,"Harrison, Johnson and Roberts",EdTech,21-100,Indonesia,Organic,2025-08-14,2025-08-01,Growth,0.0,0.0,false,2026-03-01,7,2093.0,48.3,Needs Attention,0.3,22.3,0
+ACC-0237,Warner-Gibson,Healthcare,100+,Indonesia,Organic,2026-01-21,2026-01-01,Enterprise,999.0,11988.0,true,,10,9990.0,82.5,Healthy,0.6267,87.4,0
+ACC-0238,"Hall, Baker and Moody",Manufacturing,21-100,Singapore,Outbound,2025-07-05,2025-07-01,Starter,0.0,0.0,false,2026-06-01,11,2489.0,32.3,At Risk,0.2,29.4,1
+ACC-0239,"Guerrero, Peck and Coleman",E-Commerce,21-100,Singapore,Outbound,2025-11-09,2025-11-01,Growth,299.0,3588.0,true,,12,3588.0,80.9,Healthy,0.8,65.3,0
+ACC-0240,"Walker, Hernandez and Baker",Healthcare,100+,Indonesia,Organic,2026-07-16,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,77.3,Healthy,0.6667,68.5,0
+ACC-0241,Jones and Sons,EdTech,1-20,Singapore,Paid Ads,2026-03-20,2026-03-01,Starter,0.0,0.0,false,2026-04-01,1,99.0,22.9,At Risk,0.2,31.1,1
+ACC-0242,Larson-Holloway,Manufacturing,1-20,Malaysia,Outbound,2025-11-18,2025-11-01,Starter,0.0,0.0,false,2026-06-01,7,693.0,29.1,At Risk,0.2,20.3,1
+ACC-0243,Gonzales-Harrison,Manufacturing,21-100,Indonesia,Paid Ads,2026-02-14,2026-02-01,Growth,0.0,0.0,false,2026-07-01,5,1495.0,14.7,At Risk,0.15,26.9,3
+ACC-0244,Lyons-Bender,Healthcare,1-20,Singapore,Organic,2026-02-09,2026-02-01,Growth,299.0,3588.0,true,,9,1291.0,79.8,Healthy,0.8,62.4,0
+ACC-0245,"Fernandez, Kim and George",Healthcare,21-100,Vietnam,Paid Ads,2026-03-25,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,78.1,Healthy,0.6,77.3,0
+ACC-0246,Navarro-Munoz,E-Commerce,21-100,Indonesia,Outbound,2025-04-25,2025-04-01,Growth,0.0,0.0,false,2025-06-01,2,598.0,23.6,At Risk,0.2,33.2,1
+ACC-0247,Davis Ltd,EdTech,21-100,Singapore,Organic,2025-03-11,2025-03-01,Growth,299.0,3588.0,true,,20,5980.0,87.1,Healthy,0.85,78.1,0
+ACC-0248,"Matthews, Smith and Hubbard",Healthcare,1-20,Vietnam,Outbound,2026-05-26,2026-05-01,Starter,99.0,1188.0,true,,6,594.0,86.5,Healthy,0.8,81.4,0
+ACC-0249,Johnston-Hines,Manufacturing,1-20,Vietnam,Paid Ads,2025-11-19,2025-11-01,Starter,99.0,1188.0,true,,12,1188.0,77.7,Healthy,0.6,76.2,0
+ACC-0250,Ruiz Ltd,Healthcare,21-100,Malaysia,Partner,2026-03-05,2026-03-01,Growth,0.0,0.0,false,2026-04-01,1,299.0,16.8,At Risk,0.2,28.0,2
+ACC-0251,Moon-White,FinTech,1-20,Indonesia,Organic,2026-08-02,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,74.8,Healthy,0.6,68.0,0
+ACC-0252,"Graham, Olsen and Costa",E-Commerce,1-20,Singapore,Organic,2025-11-07,2025-11-01,Starter,0.0,0.0,false,2026-02-01,3,297.0,25.1,At Risk,0.2,37.3,1
+ACC-0253,Bailey-Cook,Manufacturing,21-100,Malaysia,Outbound,2026-04-03,2026-04-01,Growth,0.0,0.0,false,2026-06-01,2,598.0,15.5,At Risk,0.15,29.4,2
+ACC-0254,"Garcia, Martin and Jenkins",EdTech,21-100,Indonesia,Organic,2025-09-21,2025-09-01,Enterprise,999.0,11988.0,true,,14,11186.0,80.9,Healthy,0.8267,62.8,0
+ACC-0255,Roberts-Landry,Healthcare,21-100,Malaysia,Organic,2024-11-22,2024-11-01,Enterprise,999.0,11988.0,true,,24,16276.0,75.5,Healthy,0.6,69.9,0
+ACC-0256,"Johnson, Miller and King",Manufacturing,1-20,Singapore,Organic,2026-02-14,2026-02-01,Growth,299.0,3588.0,true,,9,2291.0,84.6,Healthy,0.7,86.0,0
+ACC-0257,Cordova Group,EdTech,1-20,Philippines,Paid Ads,2025-11-07,2025-11-01,Growth,299.0,3588.0,true,,12,1588.0,83.8,Healthy,0.9,63.8,0
+ACC-0258,"Bryan, Smith and Booth",Healthcare,100+,Singapore,Partner,2025-11-08,2025-11-01,Enterprise,999.0,11988.0,true,,12,11988.0,76.1,Healthy,0.6667,65.1,0
+ACC-0259,Gutierrez-Lopez,Logistics,100+,Indonesia,Outbound,2025-09-08,2025-09-01,Enterprise,999.0,11988.0,true,,14,13986.0,88.7,Healthy,0.7333,94.5,0
+ACC-0260,Dean-Jimenez,E-Commerce,1-20,Malaysia,Paid Ads,2025-05-06,2025-05-01,Starter,99.0,1188.0,true,,18,1782.0,55.8,Needs Attention,0.8,65.0,1
+ACC-0261,Wolf-Harris,Healthcare,1-20,Malaysia,Partner,2025-09-23,2025-09-01,Growth,299.0,3588.0,true,,14,3786.0,85.8,Healthy,0.65,94.5,0
+ACC-0262,"Anderson, Roberts and Gilmore",Logistics,100+,Indonesia,Outbound,2025-02-17,2025-02-01,Growth,299.0,3588.0,true,,21,18179.0,88.7,Healthy,0.85,82.6,0
+ACC-0263,Martinez-Dudley,E-Commerce,100+,Indonesia,Outbound,2025-11-12,2025-11-01,Enterprise,999.0,11988.0,true,,12,11988.0,78.9,Healthy,0.6267,77.1,0
+ACC-0264,"Lloyd, Mckinney and Collins",E-Commerce,100+,Indonesia,Paid Ads,2026-03-14,2026-03-01,Enterprise,0.0,0.0,false,2026-07-01,4,3996.0,23.5,At Risk,0.2133,31.5,1
+ACC-0265,Tran Inc,E-Commerce,1-20,Indonesia,Organic,2026-02-12,2026-02-01,Starter,0.0,0.0,false,2026-05-01,3,297.0,29.8,At Risk,0.2,22.2,1
+ACC-0266,Gay Inc,FinTech,21-100,Philippines,Paid Ads,2026-03-08,2026-03-01,Growth,0.0,0.0,false,2026-06-01,3,897.0,20.3,At Risk,0.15,28.8,1
+ACC-0267,Valentine-Holland,Healthcare,100+,Singapore,Outbound,2025-01-21,2025-01-01,Growth,299.0,3588.0,true,,22,10078.0,83.1,Healthy,0.85,66.7,0
+ACC-0268,Jimenez Ltd,EdTech,21-100,Vietnam,Partner,2026-08-04,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,80.8,Healthy,0.8,65.2,0
+ACC-0269,Hicks-Hill,EdTech,1-20,Malaysia,Outbound,2025-07-22,2025-07-01,Growth,299.0,3588.0,true,,16,1784.0,83.8,Healthy,0.6,93.7,0
+ACC-0270,Baird-Sanchez,FinTech,1-20,Singapore,Partner,2025-11-20,2025-11-01,Starter,0.0,0.0,false,2025-12-01,1,99.0,19.7,At Risk,0.2,36.4,3
+ACC-0271,"Thomas, Lee and Greene",Logistics,1-20,Indonesia,Organic,2025-02-19,2025-02-01,Starter,0.0,0.0,false,2025-05-01,3,297.0,18.1,At Risk,0.2,31.7,2
+ACC-0272,"Suarez, Shields and Hill",E-Commerce,1-20,Singapore,Paid Ads,2026-06-26,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,72.8,Healthy,0.6,62.3,0
+ACC-0273,Morgan-French,Healthcare,100+,Indonesia,Outbound,2025-11-24,2025-11-01,Enterprise,999.0,11988.0,true,,12,11988.0,92.4,Healthy,0.8533,92.9,0
+ACC-0274,Hoover-Campbell,EdTech,100+,Indonesia,Paid Ads,2026-07-17,2026-07-01,Enterprise,999.0,11988.0,true,,4,3996.0,80.7,Healthy,0.8,64.9,0
+ACC-0275,Monroe-Carpenter,Manufacturing,1-20,Indonesia,Organic,2025-10-13,2025-10-01,Growth,299.0,3588.0,true,,13,1487.0,79.1,Healthy,0.75,65.2,0
+ACC-0276,"Burns, Hernandez and Ryan",FinTech,1-20,Indonesia,Paid Ads,2025-08-24,2025-08-01,Growth,299.0,3588.0,true,,15,1885.0,84.7,Healthy,0.85,71.2,0
+ACC-0277,Cook-Hines,Manufacturing,1-20,Singapore,Organic,2025-12-06,2025-12-01,Growth,0.0,0.0,false,2026-08-01,8,1192.0,55.4,Needs Attention,0.3,42.7,0
+ACC-0278,Gibson-Morris,Manufacturing,21-100,Indonesia,Outbound,2024-12-10,2024-12-01,Enterprise,999.0,11988.0,true,,23,15277.0,85.5,Healthy,0.76,82.5,0
+ACC-0279,Pollard and Sons,FinTech,21-100,Indonesia,Paid Ads,2026-03-14,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,75.8,Healthy,0.65,65.8,0
+ACC-0280,"Reyes, Chase and Jenkins",E-Commerce,1-20,Indonesia,Paid Ads,2026-07-20,2026-07-01,Starter,0.0,0.0,false,2026-09-01,2,198.0,19.2,At Risk,0.2,34.9,2
+ACC-0281,Garner-Thornton,E-Commerce,21-100,Indonesia,Paid Ads,2024-12-24,2024-12-01,Starter,0.0,0.0,false,2025-11-01,11,1889.0,19.4,At Risk,0.2,35.4,2
+ACC-0282,Hughes-Alvarado,E-Commerce,1-20,Singapore,Outbound,2025-03-14,2025-03-01,Starter,0.0,0.0,false,2026-01-01,10,990.0,27.2,At Risk,0.2,43.4,1
+ACC-0283,"Pollard, Simpson and Johnson",E-Commerce,1-20,Singapore,Outbound,2025-11-05,2025-11-01,Starter,0.0,0.0,false,2026-02-01,3,297.0,30.2,At Risk,0.2,23.4,1
+ACC-0284,"Sanford, Rivera and Garcia",Logistics,100+,Indonesia,Organic,2025-06-17,2025-06-01,Enterprise,999.0,11988.0,true,,17,16983.0,90.7,Healthy,0.8933,84.1,0
+ACC-0285,Garcia-Lozano,Manufacturing,1-20,Indonesia,Paid Ads,2026-03-22,2026-03-01,Starter,99.0,1188.0,true,,8,792.0,76.4,Healthy,0.6,72.6,0
+ACC-0286,Bowen Group,FinTech,100+,Indonesia,Outbound,2025-01-18,2025-01-01,Growth,299.0,3588.0,true,,22,15678.0,78.0,Healthy,0.6,77.0,0
+ACC-0287,"Booker, Jones and Harrington",FinTech,1-20,Indonesia,Paid Ads,2026-05-01,2026-05-01,Starter,99.0,1188.0,true,,6,594.0,81.2,Healthy,0.8,66.2,0
+ACC-0288,Morgan-Schwartz,E-Commerce,21-100,Indonesia,Outbound,2024-12-11,2024-12-01,Enterprise,0.0,0.0,false,2026-03-01,15,8685.0,41.6,At Risk,0.32,44.1,1
+ACC-0289,"Miller, Murphy and Craig",FinTech,1-20,Vietnam,Paid Ads,2025-08-10,2025-08-01,Starter,0.0,0.0,false,2025-11-01,3,297.0,50.0,Needs Attention,0.2,37.1,0
+ACC-0290,"James, Stewart and Higgins",FinTech,21-100,Indonesia,Partner,2026-02-02,2026-02-01,Growth,299.0,3588.0,true,,9,2691.0,77.5,Healthy,0.65,70.6,0
+ACC-0291,Brennan-Johnson,FinTech,21-100,Indonesia,Paid Ads,2025-07-07,2025-07-01,Enterprise,999.0,11988.0,true,,16,5484.0,78.3,Healthy,0.72,66.1,0
+ACC-0292,Young Ltd,Logistics,1-20,Indonesia,Paid Ads,2025-01-05,2025-01-01,Starter,0.0,0.0,false,2025-02-01,1,99.0,24.4,At Risk,0.2,35.5,1
+ACC-0293,Bright-Francis,FinTech,1-20,Vietnam,Organic,2026-08-02,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,74.2,Healthy,0.6,66.3,0
+ACC-0294,Good-Hodges,Manufacturing,21-100,Indonesia,Partner,2026-01-26,2026-01-01,Starter,99.0,1188.0,true,,10,1790.0,78.8,Healthy,0.6,79.3,0
+ACC-0295,"Brennan, Wallace and Benson",Healthcare,21-100,Philippines,Outbound,2026-04-24,2026-04-01,Growth,299.0,3588.0,true,,7,2093.0,91.1,Healthy,0.85,89.5,0
+ACC-0296,Williams Inc,EdTech,1-20,Singapore,Paid Ads,2025-03-25,2025-03-01,Starter,99.0,1188.0,true,,20,1980.0,83.7,Healthy,0.6,93.5,0
+ACC-0297,Howard-Jordan,EdTech,1-20,Singapore,Paid Ads,2024-11-12,2024-11-01,Starter,0.0,0.0,false,2025-06-01,7,693.0,21.3,At Risk,0.2,26.6,1
+ACC-0298,Schmidt PLC,FinTech,21-100,Indonesia,Outbound,2026-03-11,2026-03-01,Starter,99.0,1188.0,true,,8,1192.0,80.6,Healthy,0.6,84.6,0
+ACC-0299,"Sparks, Jackson and Miller",Manufacturing,21-100,Indonesia,Outbound,2026-03-24,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,82.5,Healthy,0.75,75.0,0
+ACC-0300,Harvey-Allen,Manufacturing,100+,Malaysia,Paid Ads,2026-04-09,2026-04-01,Enterprise,999.0,11988.0,true,,7,6993.0,80.7,Healthy,0.7733,67.6,0
+ACC-0301,"Thomas, Murray and King",EdTech,1-20,Indonesia,Outbound,2026-05-01,2026-05-01,Starter,99.0,1188.0,true,,6,594.0,81.5,Healthy,0.8,67.0,0
+ACC-0302,Estrada-Nolan,Logistics,21-100,Indonesia,Partner,2025-02-21,2025-02-01,Growth,299.0,3588.0,true,,21,6279.0,86.3,Healthy,0.75,86.0,0
+ACC-0303,Santana-Byrd,EdTech,1-20,Indonesia,Organic,2025-08-01,2025-08-01,Starter,99.0,1188.0,true,,15,3285.0,84.9,Healthy,0.8,76.8,0
+ACC-0304,Jones LLC,EdTech,1-20,Philippines,Paid Ads,2025-04-24,2025-04-01,Starter,0.0,0.0,false,2025-10-01,6,594.0,21.8,At Risk,0.2,42.2,2
+ACC-0305,"Evans, Hayden and Vaughn",E-Commerce,21-100,Indonesia,Partner,2025-07-16,2025-07-01,Starter,99.0,1188.0,true,,16,2784.0,76.8,Healthy,0.6,73.6,0
+ACC-0306,Bruce-Gonzalez,EdTech,1-20,Singapore,Organic,2024-12-16,2024-12-01,Starter,0.0,0.0,false,2025-04-01,4,396.0,15.1,At Risk,0.2,23.2,2
+ACC-0307,Castaneda-Rodriguez,Healthcare,1-20,Indonesia,Partner,2025-07-07,2025-07-01,Starter,99.0,1188.0,true,,16,1584.0,79.8,Healthy,0.8,62.4,0
+ACC-0308,Armstrong-Andrews,Healthcare,21-100,Thailand,Outbound,2025-10-26,2025-10-01,Enterprise,999.0,11988.0,true,,13,5987.0,82.7,Healthy,0.88,62.7,0
+ACC-0309,"Phillips, Spence and Barrett",EdTech,1-20,Indonesia,Organic,2026-03-12,2026-03-01,Starter,0.0,0.0,false,2026-08-01,5,495.0,37.4,At Risk,0.2,44.0,1
+ACC-0310,Smith-Grimes,FinTech,1-20,Indonesia,Organic,2025-10-26,2025-10-01,Growth,299.0,3588.0,true,,13,2487.0,93.2,Healthy,0.85,95.6,0
+ACC-0311,"Beltran, Lozano and Mcgee",Healthcare,1-20,Malaysia,Organic,2025-02-15,2025-02-01,Starter,0.0,0.0,false,2025-11-01,9,891.0,19.5,At Risk,0.2,35.8,2
+ACC-0312,Parsons-Hall,E-Commerce,100+,Indonesia,Partner,2026-06-11,2026-06-01,Enterprise,999.0,11988.0,true,,5,4995.0,83.1,Healthy,0.84,67.6,0
+ACC-0313,Robinson-Lee,FinTech,1-20,Malaysia,Outbound,2025-02-05,2025-02-01,Starter,0.0,0.0,false,2026-07-01,17,1683.0,23.6,At Risk,0.2,33.2,1
+ACC-0314,Byrd-Le,Logistics,21-100,Malaysia,Partner,2026-06-16,2026-06-01,Enterprise,999.0,11988.0,true,,5,2895.0,83.9,Healthy,0.7067,83.4,0
+ACC-0315,"Becker, Taylor and Davis",FinTech,21-100,Indonesia,Organic,2025-09-01,2025-09-01,Enterprise,999.0,11988.0,true,,14,11886.0,92.2,Healthy,0.92,85.6,0
+ACC-0316,"Lucas, Parker and Alexander",Healthcare,1-20,Vietnam,Outbound,2025-10-22,2025-10-01,Starter,0.0,0.0,false,2026-06-01,8,792.0,17.6,At Risk,0.2,30.4,2
+ACC-0317,"Diaz, Anderson and Browning",Manufacturing,1-20,Indonesia,Paid Ads,2025-08-25,2025-08-01,Starter,0.0,0.0,false,2025-12-01,4,396.0,14.6,At Risk,0.2,21.8,2
+ACC-0318,Burgess-Thompson,Healthcare,21-100,Indonesia,Outbound,2025-03-17,2025-03-01,Enterprise,999.0,11988.0,true,,20,17880.0,88.6,Healthy,0.8933,78.0,0
+ACC-0319,Buchanan LLC,Manufacturing,21-100,Vietnam,Organic,2025-03-14,2025-03-01,Growth,299.0,3588.0,true,,20,17180.0,84.4,Healthy,0.75,80.3,0
+ACC-0320,"Shaw, Nelson and Martin",FinTech,1-20,Indonesia,Paid Ads,2025-02-08,2025-02-01,Starter,0.0,0.0,false,2025-03-01,1,99.0,19.2,At Risk,0.2,20.5,1
+ACC-0321,Coffey-Phillips,FinTech,21-100,Indonesia,Paid Ads,2025-12-18,2025-12-01,Growth,299.0,3588.0,true,,11,3289.0,95.1,Healthy,0.95,91.1,0
+ACC-0322,Brock-Mcdonald,E-Commerce,100+,Vietnam,Outbound,2026-01-17,2026-01-01,Enterprise,999.0,11988.0,true,,10,9990.0,89.2,Healthy,0.7333,95.9,0
+ACC-0323,Taylor and Sons,Logistics,21-100,Indonesia,Outbound,2024-12-22,2024-12-01,Growth,299.0,3588.0,true,,23,6877.0,84.7,Healthy,0.9,66.3,0
+ACC-0324,"Ramsey, Whitney and Coffey",EdTech,100+,Malaysia,Outbound,2025-07-08,2025-07-01,Enterprise,999.0,11988.0,true,,16,15984.0,85.3,Healthy,0.6267,95.2,0
+ACC-0325,"Diaz, Gibbs and Smith",Manufacturing,1-20,Malaysia,Outbound,2026-02-09,2026-02-01,Growth,299.0,3588.0,true,,9,2291.0,90.3,Healthy,0.9,82.2,0
+ACC-0326,"Martinez, Richardson and Curry",Manufacturing,100+,Singapore,Paid Ads,2024-11-10,2024-11-01,Enterprise,0.0,0.0,false,2026-06-01,19,18981.0,28.9,At Risk,0.2667,41.7,1
+ACC-0327,Richards-Carson,E-Commerce,21-100,Thailand,Organic,2025-05-02,2025-05-01,Growth,299.0,3588.0,true,,18,5382.0,74.5,Healthy,0.6,67.2,0
+ACC-0328,Rodriguez-Hall,Manufacturing,21-100,Indonesia,Organic,2026-01-02,2026-01-01,Growth,299.0,3588.0,true,,10,2990.0,81.9,Healthy,0.65,83.2,0
+ACC-0329,Harvey PLC,EdTech,1-20,Philippines,Paid Ads,2024-11-25,2024-11-01,Starter,0.0,0.0,false,2025-01-01,2,198.0,32.9,At Risk,0.2,31.2,1
+ACC-0330,Herman-Walker,Logistics,21-100,Indonesia,Organic,2026-03-21,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,82.6,Healthy,0.65,85.2,0
+ACC-0331,Reid Group,E-Commerce,1-20,Malaysia,Organic,2025-12-24,2025-12-01,Starter,0.0,0.0,false,2026-04-01,4,396.0,35.4,At Risk,0.2,38.2,1
+ACC-0332,"Turner, Ortiz and Taylor",Healthcare,21-100,Philippines,Organic,2025-02-18,2025-02-01,Enterprise,999.0,11988.0,true,,21,18879.0,87.9,Healthy,0.9333,72.0,0
+ACC-0333,Torres Group,E-Commerce,21-100,Philippines,Paid Ads,2025-08-05,2025-08-01,Enterprise,999.0,11988.0,true,,15,10785.0,87.0,Healthy,0.84,78.9,0
+ACC-0334,Davis PLC,E-Commerce,21-100,Indonesia,Organic,2025-09-17,2025-09-01,Enterprise,999.0,11988.0,true,,14,6986.0,85.1,Healthy,0.6133,96.0,0
+ACC-0335,Price LLC,Logistics,21-100,Indonesia,Organic,2025-03-18,2025-03-01,Enterprise,999.0,11988.0,true,,20,8780.0,91.7,Healthy,0.8667,89.5,0
+ACC-0336,"Avery, Horton and Fernandez",E-Commerce,1-20,Singapore,Organic,2026-02-06,2026-02-01,Starter,0.0,0.0,false,2026-03-01,1,99.0,20.2,At Risk,0.2,37.7,2
+ACC-0337,"Newton, Moore and Perry",Healthcare,1-20,Indonesia,Paid Ads,2025-05-11,2025-05-01,Growth,299.0,3588.0,true,,18,1982.0,84.4,Healthy,0.7,85.5,0
+ACC-0338,Bass PLC,E-Commerce,1-20,Indonesia,Paid Ads,2025-12-21,2025-12-01,Starter,99.0,1188.0,true,,11,1089.0,83.1,Healthy,0.8,71.8,0
+ACC-0339,Crosby-Ramirez,EdTech,1-20,Singapore,Partner,2026-02-19,2026-02-01,Growth,299.0,3588.0,true,,9,1491.0,86.9,Healthy,0.75,87.7,0
+ACC-0340,"Wood, Ramos and Sampson",EdTech,21-100,Singapore,Organic,2025-09-12,2025-09-01,Starter,99.0,1188.0,true,,14,2586.0,74.2,Healthy,0.6,66.2,0
+ACC-0341,Garcia-Jennings,EdTech,100+,Indonesia,Organic,2026-03-08,2026-03-01,Enterprise,999.0,11988.0,true,,8,7992.0,85.1,Healthy,0.7867,78.7,0
+ACC-0342,"Winters, Newman and Brown",FinTech,1-20,Thailand,Outbound,2025-06-18,2025-06-01,Starter,0.0,0.0,false,2025-07-01,1,99.0,19.2,At Risk,0.2,34.9,2
+ACC-0343,Lopez-Martinez,EdTech,1-20,Philippines,Partner,2025-06-25,2025-06-01,Starter,0.0,0.0,false,2025-08-01,2,198.0,16.2,At Risk,0.2,26.4,2
+ACC-0344,Davis-Lewis,Healthcare,21-100,Indonesia,Organic,2026-05-11,2026-05-01,Growth,299.0,3588.0,true,,6,1794.0,81.0,Healthy,0.8,65.6,0
+ACC-0345,"Harper, Smith and Buchanan",EdTech,1-20,Singapore,Organic,2025-11-23,2025-11-01,Growth,299.0,3588.0,true,,12,5088.0,86.4,Healthy,0.75,86.2,0
+ACC-0346,Zhang PLC,Logistics,1-20,Indonesia,Organic,2026-08-19,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,88.8,Healthy,0.8,88.1,0
+ACC-0347,Jones PLC,EdTech,1-20,Singapore,Paid Ads,2025-04-17,2025-04-01,Starter,0.0,0.0,false,2026-08-01,16,1584.0,47.1,Needs Attention,0.2,29.0,0
+ACC-0348,Willis and Sons,Logistics,21-100,Indonesia,Organic,2026-05-10,2026-05-01,Growth,299.0,3588.0,true,,6,1794.0,87.1,Healthy,0.85,78.1,0
+ACC-0349,Schroeder-Kramer,FinTech,21-100,Indonesia,Outbound,2025-11-22,2025-11-01,Growth,0.0,0.0,false,2026-06-01,7,2093.0,22.2,At Risk,0.25,38.5,2
+ACC-0350,"Smith, Garrison and Thomas",Healthcare,1-20,Indonesia,Organic,2026-06-14,2026-06-01,Starter,0.0,0.0,false,2026-10-01,4,396.0,32.9,At Risk,0.2,31.2,1
+ACC-0351,Fernandez and Sons,FinTech,21-100,Indonesia,Partner,2025-02-19,2025-02-01,Enterprise,999.0,11988.0,true,,21,15379.0,90.0,Healthy,0.96,75.4,0
+ACC-0352,Guerrero Inc,E-Commerce,21-100,Indonesia,Partner,2025-05-25,2025-05-01,Enterprise,0.0,0.0,false,2026-07-01,14,8386.0,20.5,At Risk,0.2,38.5,2
+ACC-0353,Smith and Sons,Logistics,21-100,Malaysia,Outbound,2025-05-23,2025-05-01,Enterprise,999.0,11988.0,true,,18,12382.0,80.2,Healthy,0.68,75.3,0
+ACC-0354,"Morris, Thompson and Williams",E-Commerce,1-20,Vietnam,Paid Ads,2026-02-24,2026-02-01,Growth,299.0,3588.0,true,,9,1091.0,65.8,Needs Attention,0.65,80.1,1
+ACC-0355,"Fisher, Wilson and Brown",Logistics,1-20,Malaysia,Paid Ads,2025-04-17,2025-04-01,Starter,0.0,0.0,false,2025-07-01,3,297.0,15.4,At Risk,0.2,23.9,2
+ACC-0356,Strickland-Palmer,Logistics,1-20,Singapore,Organic,2026-05-11,2026-05-01,Starter,0.0,0.0,false,2026-08-01,3,297.0,20.2,At Risk,0.2,37.8,3
+ACC-0357,Hayes and Sons,FinTech,100+,Indonesia,Paid Ads,2026-05-17,2026-05-01,Enterprise,999.0,11988.0,true,,6,5994.0,87.7,Healthy,0.76,88.9,0
+ACC-0358,"Williams, Logan and Camacho",Logistics,21-100,Indonesia,Partner,2024-11-04,2024-11-01,Enterprise,999.0,11988.0,true,,24,13476.0,88.2,Healthy,0.96,70.3,0
+ACC-0359,"Turner, Schneider and Johnson",Manufacturing,1-20,Indonesia,Partner,2026-06-13,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,79.5,Healthy,0.6,81.5,0
+ACC-0360,Boone-Simmons,EdTech,21-100,Indonesia,Outbound,2025-01-12,2025-01-01,Growth,0.0,0.0,false,2026-06-01,17,5083.0,21.9,At Risk,0.25,37.5,2
+ACC-0361,Henry Group,E-Commerce,21-100,Indonesia,Organic,2026-08-13,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,76.1,Healthy,0.6,71.7,0
+ACC-0362,Lam LLC,Manufacturing,1-20,Indonesia,Organic,2026-08-08,2026-08-01,Starter,99.0,1188.0,true,,3,297.0,87.4,Healthy,0.8,84.0,0
+ACC-0363,"Hernandez, Martinez and Weber",Healthcare,100+,Indonesia,Organic,2024-12-01,2024-12-01,Enterprise,999.0,11988.0,true,,23,22977.0,83.4,Healthy,0.7467,78.0,0
+ACC-0364,"Kelley, Nguyen and Vang",E-Commerce,1-20,Malaysia,Paid Ads,2024-11-12,2024-11-01,Starter,0.0,0.0,false,2025-01-01,2,198.0,14.7,At Risk,0.2,21.9,2
+ACC-0365,"Phillips, Wagner and Jordan",FinTech,1-20,Indonesia,Paid Ads,2025-04-05,2025-04-01,Growth,299.0,3588.0,true,,19,3281.0,85.0,Healthy,0.85,72.0,0
+ACC-0366,"Wilson, Pena and Rich",Healthcare,100+,Philippines,Outbound,2026-03-13,2026-03-01,Enterprise,999.0,11988.0,true,,8,7992.0,87.0,Healthy,0.8,82.8,0
+ACC-0367,"Le, Lewis and Hayes",Logistics,100+,Indonesia,Outbound,2024-11-24,2024-11-01,Growth,299.0,3588.0,true,,24,17676.0,82.8,Healthy,0.7,80.8,0
+ACC-0368,Gutierrez Group,EdTech,21-100,Indonesia,Outbound,2026-07-10,2026-07-01,Growth,299.0,3588.0,true,,4,1196.0,73.5,Healthy,0.6,64.3,0
+ACC-0369,Perry-Davis,EdTech,1-20,Philippines,Paid Ads,2025-06-14,2025-06-01,Starter,0.0,0.0,false,2026-01-01,7,693.0,52.5,Needs Attention,0.2,44.3,0
+ACC-0370,Edwards-Scott,FinTech,21-100,Singapore,Partner,2025-10-18,2025-10-01,Enterprise,999.0,11988.0,true,,13,8787.0,91.0,Healthy,0.84,90.2,0
+ACC-0371,Mcdaniel Group,Logistics,1-20,Indonesia,Paid Ads,2025-11-04,2025-11-01,Starter,99.0,1188.0,true,,12,1188.0,81.6,Healthy,0.8,67.3,0
+ACC-0372,Davis Inc,FinTech,21-100,Singapore,Organic,2025-01-23,2025-01-01,Enterprise,999.0,11988.0,true,,22,20578.0,92.8,Healthy,0.9067,88.8,0
+ACC-0373,Reynolds Ltd,E-Commerce,1-20,Indonesia,Outbound,2026-03-12,2026-03-01,Starter,99.0,1188.0,true,,8,792.0,80.2,Healthy,0.8,63.5,0
+ACC-0374,"Watson, Anderson and Brown",FinTech,1-20,Philippines,Organic,2025-03-19,2025-03-01,Starter,0.0,0.0,false,2025-06-01,3,297.0,34.7,At Risk,0.2,36.2,1
+ACC-0375,"Hoffman, Santiago and Jenkins",EdTech,1-20,Singapore,Paid Ads,2025-12-14,2025-12-01,Starter,99.0,1188.0,true,,11,1089.0,86.6,Healthy,0.8,81.7,0
+ACC-0376,"Pugh, Henderson and Moon",FinTech,21-100,Philippines,Organic,2025-08-16,2025-08-01,Growth,0.0,0.0,false,2026-04-01,8,2392.0,29.3,At Risk,0.25,44.4,1
+ACC-0377,Schmitt PLC,E-Commerce,1-20,Thailand,Paid Ads,2026-06-08,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,81.5,Healthy,0.6,87.0,0
+ACC-0378,Bell-Lane,E-Commerce,100+,Indonesia,Partner,2025-12-01,2025-12-01,Enterprise,0.0,0.0,false,2026-06-01,6,5994.0,18.9,At Risk,0.2,33.9,2
+ACC-0379,Moore Group,EdTech,1-20,Malaysia,Organic,2026-03-08,2026-03-01,Starter,0.0,0.0,false,2026-07-01,4,396.0,33.8,At Risk,0.2,33.8,1
+ACC-0380,Boone LLC,Healthcare,100+,Thailand,Outbound,2025-02-01,2025-02-01,Enterprise,0.0,0.0,false,2025-03-01,1,999.0,20.9,At Risk,0.2533,20.0,1
+ACC-0381,"Richardson, Farmer and Andrews",Logistics,1-20,Malaysia,Organic,2026-02-21,2026-02-01,Starter,99.0,1188.0,true,,9,891.0,81.8,Healthy,0.6,87.9,0
+ACC-0382,Bruce-Villegas,Healthcare,21-100,Indonesia,Outbound,2025-12-10,2025-12-01,Enterprise,999.0,11988.0,true,,11,4689.0,85.5,Healthy,0.6933,89.2,0
+ACC-0383,"Austin, Day and Johnson",E-Commerce,1-20,Indonesia,Paid Ads,2026-07-06,2026-07-01,Starter,0.0,0.0,false,2026-09-01,2,198.0,34.0,At Risk,0.2,34.2,1
+ACC-0384,"Gallegos, Adams and White",Manufacturing,1-20,Indonesia,Paid Ads,2025-07-17,2025-07-01,Starter,0.0,0.0,false,2026-08-01,13,1287.0,50.6,Needs Attention,0.2,39.0,0
+ACC-0385,"Farmer, Dorsey and Bell",FinTech,100+,Singapore,Partner,2025-11-05,2025-11-01,Growth,299.0,3588.0,true,,12,4288.0,75.7,Healthy,0.6,70.5,0
+ACC-0386,Kane PLC,E-Commerce,1-20,Indonesia,Paid Ads,2025-03-24,2025-03-01,Starter,0.0,0.0,false,2025-06-01,3,297.0,15.9,At Risk,0.2,25.5,2
+ACC-0387,"Morales, Thomas and Schultz",Logistics,21-100,Indonesia,Outbound,2026-03-10,2026-03-01,Growth,299.0,3588.0,true,,8,2392.0,84.5,Healthy,0.65,90.8,0
+ACC-0388,Davis PLC,FinTech,1-20,Indonesia,Paid Ads,2024-12-01,2024-12-01,Starter,0.0,0.0,false,2025-03-01,3,297.0,22.6,At Risk,0.2,44.5,3
+ACC-0389,Bennett Group,EdTech,1-20,Indonesia,Paid Ads,2026-05-16,2026-05-01,Starter,99.0,1188.0,true,,6,594.0,91.4,Healthy,0.8,95.5,0
+ACC-0390,Moore-Collins,E-Commerce,1-20,Indonesia,Paid Ads,2025-08-22,2025-08-01,Starter,0.0,0.0,false,2026-03-01,7,693.0,49.6,Needs Attention,0.2,35.9,0
+ACC-0391,Frank-Bradley,FinTech,21-100,Indonesia,Organic,2026-07-06,2026-07-01,Growth,299.0,3588.0,true,,4,1196.0,91.3,Healthy,0.95,80.0,0
+ACC-0392,Ware and Sons,E-Commerce,1-20,Philippines,Organic,2026-04-26,2026-04-01,Starter,99.0,1188.0,true,,7,693.0,81.7,Healthy,0.8,67.6,0
+ACC-0393,Webster Inc,EdTech,21-100,Singapore,Paid Ads,2025-10-24,2025-10-01,Enterprise,999.0,11988.0,true,,13,9487.0,88.4,Healthy,0.8133,85.4,0
+ACC-0394,"Miller, Ramos and Coleman",E-Commerce,1-20,Vietnam,Organic,2025-08-09,2025-08-01,Starter,0.0,0.0,false,2025-09-01,1,99.0,18.7,At Risk,0.2,33.4,2
+ACC-0395,"Ramos, Nelson and Fischer",EdTech,21-100,Malaysia,Organic,2025-08-12,2025-08-01,Enterprise,999.0,11988.0,true,,15,9385.0,79.7,Healthy,0.6933,72.8,0
+ACC-0396,Reed Inc,Manufacturing,1-20,Indonesia,Paid Ads,2025-10-12,2025-10-01,Growth,299.0,3588.0,true,,13,2287.0,85.0,Healthy,0.65,92.0,0
+ACC-0397,Gregory-Watkins,Manufacturing,1-20,Indonesia,Paid Ads,2025-06-08,2025-06-01,Starter,0.0,0.0,false,2025-07-01,1,99.0,33.9,At Risk,0.2,33.9,1
+ACC-0398,"Estrada, Williams and Foster",E-Commerce,1-20,Indonesia,Organic,2026-08-10,2026-08-01,Starter,0.0,0.0,false,2026-10-01,2,198.0,17.6,At Risk,0.2,30.3,2
+ACC-0399,"Brown, Harris and Dougherty",Healthcare,21-100,Philippines,Paid Ads,2025-10-03,2025-10-01,Growth,299.0,3588.0,true,,13,3887.0,82.7,Healthy,0.6,90.7,0
+ACC-0400,Duran LLC,FinTech,1-20,Malaysia,Paid Ads,2025-07-02,2025-07-01,Starter,0.0,0.0,false,2025-08-01,1,99.0,49.8,Needs Attention,0.2,36.6,0
+ACC-0401,Wilson-Jimenez,EdTech,21-100,Indonesia,Paid Ads,2025-05-21,2025-05-01,Growth,299.0,3588.0,true,,18,5382.0,82.3,Healthy,0.85,64.3,0
+ACC-0402,Thompson-James,E-Commerce,1-20,Indonesia,Paid Ads,2025-10-14,2025-10-01,Starter,99.0,1188.0,true,,13,1287.0,74.6,Healthy,0.6,67.5,0
+ACC-0403,"Hall, Hansen and Barnett",E-Commerce,21-100,Singapore,Organic,2025-05-18,2025-05-01,Growth,299.0,3588.0,true,,18,5382.0,84.7,Healthy,0.7,86.4,0
+ACC-0404,Jones-Hensley,FinTech,100+,Indonesia,Partner,2024-12-16,2024-12-01,Enterprise,999.0,11988.0,true,,23,16177.0,82.0,Healthy,0.7733,71.1,0
+ACC-0405,Graham Group,Logistics,100+,Indonesia,Outbound,2026-01-05,2026-01-01,Enterprise,999.0,11988.0,true,,10,9990.0,80.7,Healthy,0.76,68.8,0
+ACC-0406,Atkins PLC,E-Commerce,100+,Malaysia,Partner,2026-08-10,2026-08-01,Enterprise,999.0,11988.0,true,,3,2997.0,79.7,Healthy,0.6667,75.3,0
+ACC-0407,Berry-Mckinney,EdTech,1-20,Malaysia,Paid Ads,2025-10-01,2025-10-01,Starter,0.0,0.0,false,2026-04-01,6,594.0,18.7,At Risk,0.2,33.3,2
+ACC-0408,Roberts-Sullivan,Manufacturing,21-100,Indonesia,Organic,2026-04-03,2026-04-01,Growth,299.0,3588.0,true,,7,3493.0,90.4,Healthy,0.85,87.6,0
+ACC-0409,Jackson-Meza,EdTech,21-100,Indonesia,Paid Ads,2024-12-06,2024-12-01,Growth,0.0,0.0,false,2026-01-01,13,3887.0,55.8,Needs Attention,0.3,43.8,0
+ACC-0410,Collier-Gillespie,E-Commerce,1-20,Malaysia,Outbound,2026-03-25,2026-03-01,Starter,0.0,0.0,false,2026-08-01,5,495.0,19.7,At Risk,0.2,36.3,2
+ACC-0411,Kim Inc,E-Commerce,21-100,Indonesia,Organic,2026-05-24,2026-05-01,Growth,299.0,3588.0,true,,6,1794.0,86.1,Healthy,0.7,90.2,0
+ACC-0412,Graham Group,EdTech,21-100,Philippines,Organic,2024-11-23,2024-11-01,Growth,0.0,0.0,false,2025-11-01,12,3588.0,30.5,At Risk,0.2,24.4,1
+ACC-0413,"Miller, Harrell and Reese",Manufacturing,100+,Vietnam,Partner,2024-11-15,2024-11-01,Enterprise,999.0,11988.0,true,,24,23976.0,84.5,Healthy,0.76,79.8,0
+ACC-0414,Cook and Sons,Logistics,1-20,Malaysia,Organic,2026-03-05,2026-03-01,Starter,99.0,1188.0,true,,8,1392.0,85.9,Healthy,0.8,79.6,0
+ACC-0415,Dixon Inc,Logistics,21-100,Indonesia,Outbound,2025-02-26,2025-02-01,Growth,299.0,3588.0,true,,21,6279.0,81.8,Healthy,0.75,73.1,0
+ACC-0416,"Hicks, Bullock and Bailey",Logistics,100+,Singapore,Outbound,2026-04-06,2026-04-01,Enterprise,999.0,11988.0,true,,7,6993.0,80.9,Healthy,0.7467,70.8,0
+ACC-0417,"Mullen, Brewer and Hernandez",Manufacturing,21-100,Indonesia,Outbound,2025-04-02,2025-04-01,Enterprise,999.0,11988.0,true,,19,16881.0,85.4,Healthy,0.6933,88.9,0
+ACC-0418,Thomas and Sons,EdTech,1-20,Thailand,Paid Ads,2025-10-04,2025-10-01,Starter,0.0,0.0,false,2026-02-01,4,396.0,20.8,At Risk,0.2,39.4,3
+ACC-0419,Morrison Ltd,Healthcare,100+,Indonesia,Organic,2025-10-01,2025-10-01,Enterprise,999.0,11988.0,true,,13,12987.0,81.1,Healthy,0.68,78.0,0
+ACC-0420,Thompson Ltd,Logistics,21-100,Indonesia,Organic,2026-08-21,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,77.7,Healthy,0.6,76.3,0
+ACC-0421,Marshall-Elliott,Logistics,1-20,Indonesia,Paid Ads,2024-12-12,2024-12-01,Starter,0.0,0.0,false,2025-02-01,2,198.0,30.1,At Risk,0.2,23.1,1
+ACC-0422,"Cole, Glass and Cunningham",FinTech,21-100,Indonesia,Paid Ads,2025-04-23,2025-04-01,Growth,299.0,3588.0,true,,19,5681.0,90.0,Healthy,0.8,91.5,0
+ACC-0423,"Downs, Morris and Maddox",EdTech,21-100,Thailand,Outbound,2025-11-23,2025-11-01,Enterprise,999.0,11988.0,true,,12,9888.0,78.9,Healthy,0.7733,62.4,0
+ACC-0424,Hernandez-Jones,FinTech,1-20,Philippines,Organic,2024-11-24,2024-11-01,Starter,0.0,0.0,false,2025-02-01,3,297.0,15.5,At Risk,0.2,24.4,2
+ACC-0425,Welch-Hogan,FinTech,21-100,Indonesia,Organic,2025-03-02,2025-03-01,Enterprise,999.0,11988.0,true,,20,10180.0,85.9,Healthy,0.96,63.7,0
+ACC-0426,"Brown, Romero and Collins",FinTech,21-100,Singapore,Partner,2026-01-18,2026-01-01,Starter,0.0,0.0,false,2026-06-01,5,1295.0,48.2,Needs Attention,0.2,32.0,0
+ACC-0427,Johnson-Wood,EdTech,21-100,Singapore,Organic,2025-05-03,2025-05-01,Growth,0.0,0.0,false,2025-10-01,5,1495.0,32.9,At Risk,0.2,31.0,1
+ACC-0428,Jones-Lin,FinTech,100+,Indonesia,Paid Ads,2026-02-14,2026-02-01,Enterprise,999.0,11988.0,true,,9,8991.0,91.1,Healthy,0.8267,92.0,0
+ACC-0429,Gilbert PLC,Healthcare,1-20,Malaysia,Paid Ads,2025-11-11,2025-11-01,Starter,99.0,1188.0,true,,12,1188.0,78.7,Healthy,0.6,79.2,0
+ACC-0430,Ford-Spencer,Logistics,21-100,Thailand,Paid Ads,2025-01-01,2025-01-01,Growth,0.0,0.0,false,2026-05-01,16,4784.0,30.8,At Risk,0.15,30.2,1
+ACC-0431,"Huang, Cole and Pacheco",Healthcare,1-20,Malaysia,Outbound,2026-06-10,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,74.0,Healthy,0.6,65.7,0
+ACC-0432,"Lopez, Jacobs and Mason",FinTech,1-20,Singapore,Organic,2025-08-19,2025-08-01,Growth,299.0,3588.0,true,,15,3885.0,81.9,Healthy,0.7,78.4,0
+ACC-0433,Hayes LLC,Logistics,1-20,Malaysia,Paid Ads,2025-11-13,2025-11-01,Starter,0.0,0.0,false,2026-04-01,5,495.0,16.9,At Risk,0.2,28.4,2
+ACC-0434,"Miller, Lucas and Williams",Logistics,100+,Indonesia,Outbound,2025-04-21,2025-04-01,Growth,299.0,3588.0,true,,19,7981.0,90.8,Healthy,0.8,93.8,0
+ACC-0435,"Kim, Gonzales and Mills",Logistics,1-20,Singapore,Paid Ads,2025-06-17,2025-06-01,Starter,99.0,1188.0,true,,17,1683.0,83.2,Healthy,0.8,72.0,0
+ACC-0436,Cox LLC,FinTech,1-20,Malaysia,Paid Ads,2024-11-22,2024-11-01,Starter,0.0,0.0,false,2025-01-01,2,198.0,44.8,At Risk,0.2,22.3,0
+ACC-0437,Ortiz-Morgan,Logistics,21-100,Indonesia,Organic,2025-01-10,2025-01-01,Growth,0.0,0.0,false,2025-09-01,8,2392.0,37.6,At Risk,0.2,44.7,1
+ACC-0438,"Williams, Mccoy and Cook",E-Commerce,21-100,Thailand,Organic,2026-06-09,2026-06-01,Growth,299.0,3588.0,true,,5,1495.0,85.6,Healthy,0.75,83.9,0
+ACC-0439,Davis-Gregory,FinTech,21-100,Indonesia,Outbound,2026-08-04,2026-08-01,Growth,299.0,3588.0,true,,3,897.0,80.2,Healthy,0.8,63.5,0
+ACC-0440,King-York,EdTech,100+,Thailand,Partner,2025-02-14,2025-02-01,Enterprise,999.0,11988.0,true,,21,20979.0,85.0,Healthy,0.84,73.2,0
+ACC-0441,"Marks, Cook and Aguilar",FinTech,21-100,Indonesia,Partner,2025-02-25,2025-02-01,Enterprise,999.0,11988.0,true,,21,13979.0,84.7,Healthy,0.68,88.2,0
+ACC-0442,Rangel LLC,Healthcare,1-20,Indonesia,Paid Ads,2025-10-14,2025-10-01,Starter,0.0,0.0,false,2026-03-01,5,495.0,14.2,At Risk,0.2,20.7,3
+ACC-0443,"Hale, Myers and Larson",Healthcare,21-100,Singapore,Partner,2025-07-08,2025-07-01,Enterprise,0.0,0.0,false,2026-10-01,15,13585.0,23.3,At Risk,0.28,38.5,3
+ACC-0444,Collins Group,FinTech,1-20,Indonesia,Organic,2025-10-15,2025-10-01,Starter,99.0,1188.0,true,,13,1287.0,80.0,Healthy,0.6,82.8,0
+ACC-0445,"Conner, Li and Santiago",Healthcare,21-100,Indonesia,Outbound,2025-02-14,2025-02-01,Enterprise,999.0,11988.0,true,,21,19579.0,81.6,Healthy,0.7333,74.0,0
+ACC-0446,"Osborn, Gaines and Davis",EdTech,1-20,Indonesia,Partner,2025-01-15,2025-01-01,Growth,299.0,3588.0,true,,22,2578.0,90.5,Healthy,0.9,83.0,0
+ACC-0447,"Henderson, Cox and Cox",FinTech,1-20,Indonesia,Paid Ads,2025-03-07,2025-03-01,Starter,0.0,0.0,false,2025-07-01,4,396.0,27.1,At Risk,0.2,43.1,1
+ACC-0448,Bean LLC,Healthcare,1-20,Indonesia,Paid Ads,2026-07-20,2026-07-01,Starter,0.0,0.0,false,2026-10-01,3,297.0,50.5,Needs Attention,0.2,38.7,0
+ACC-0449,Lee-Cooke,EdTech,21-100,Vietnam,Partner,2025-02-18,2025-02-01,Growth,299.0,3588.0,true,,21,8379.0,89.6,Healthy,0.75,95.4,0
+ACC-0450,Jones Inc,Logistics,21-100,Singapore,Organic,2025-08-18,2025-08-01,Enterprise,0.0,0.0,false,2026-10-01,14,4886.0,19.8,At Risk,0.28,28.6,2
+ACC-0451,"Wise, Conley and Stephenson",E-Commerce,21-100,Indonesia,Outbound,2025-09-01,2025-09-01,Growth,0.0,0.0,false,2025-11-01,2,598.0,35.9,At Risk,0.2,39.6,1
+ACC-0452,Stanley PLC,E-Commerce,21-100,Indonesia,Organic,2026-02-14,2026-02-01,Enterprise,999.0,11988.0,true,,9,5491.0,89.8,Healthy,0.88,82.8,0
+ACC-0453,Harper and Sons,E-Commerce,21-100,Indonesia,Organic,2025-04-25,2025-04-01,Enterprise,999.0,11988.0,true,,19,11981.0,84.6,Healthy,0.7867,77.3,0
+ACC-0454,White Ltd,FinTech,100+,Indonesia,Partner,2026-03-12,2026-03-01,Growth,299.0,3588.0,true,,8,6592.0,85.5,Healthy,0.8,78.7,0
+ACC-0455,"Lamb, Martin and Kim",Manufacturing,1-20,Indonesia,Organic,2025-07-10,2025-07-01,Starter,0.0,0.0,false,2025-11-01,4,396.0,49.7,Needs Attention,0.2,36.3,0
+ACC-0456,Diaz-Ball,Manufacturing,21-100,Malaysia,Organic,2025-12-07,2025-12-01,Enterprise,999.0,11988.0,true,,11,8189.0,91.2,Healthy,0.8667,88.3,0
+ACC-0457,Bishop-Goodwin,Manufacturing,21-100,Thailand,Organic,2025-12-15,2025-12-01,Enterprise,999.0,11988.0,true,,11,8889.0,81.5,Healthy,0.6933,77.9,0
+ACC-0458,Young-Allen,EdTech,1-20,Malaysia,Paid Ads,2025-06-25,2025-06-01,Starter,0.0,0.0,false,2025-07-01,1,99.0,22.2,At Risk,0.2,43.5,2
+ACC-0459,Mckee-Lee,Healthcare,1-20,Vietnam,Paid Ads,2024-12-10,2024-12-01,Starter,0.0,0.0,false,2025-02-01,2,198.0,22.2,At Risk,0.2,43.3,2
+ACC-0460,"Valentine, Joyce and Murray",Healthcare,100+,Philippines,Outbound,2025-07-20,2025-07-01,Enterprise,999.0,11988.0,true,,16,15984.0,79.4,Healthy,0.64,77.1,0
+ACC-0461,Strickland-Shaw,Manufacturing,100+,Malaysia,Partner,2025-04-09,2025-04-01,Enterprise,999.0,11988.0,true,,19,16881.0,88.2,Healthy,0.8133,84.9,0
+ACC-0462,Burch-Montoya,Healthcare,21-100,Philippines,Outbound,2026-04-09,2026-04-01,Enterprise,999.0,11988.0,true,,7,4893.0,61.1,Needs Attention,0.84,76.3,1
+ACC-0463,"Taylor, Wright and Davidson",Logistics,1-20,Indonesia,Paid Ads,2025-06-19,2025-06-01,Starter,0.0,0.0,false,2025-09-01,3,297.0,23.8,At Risk,0.2,33.7,1
+ACC-0464,Spencer-Garcia,Manufacturing,21-100,Indonesia,Organic,2026-04-21,2026-04-01,Enterprise,999.0,11988.0,true,,7,4893.0,83.0,Healthy,0.6267,88.7,0
+ACC-0465,"Rosales, Mitchell and Hines",FinTech,1-20,Indonesia,Paid Ads,2025-01-15,2025-01-01,Starter,0.0,0.0,false,2025-12-01,11,1089.0,35.4,At Risk,0.2,38.4,1
+ACC-0466,Cole-Palmer,FinTech,1-20,Vietnam,Organic,2025-05-17,2025-05-01,Starter,0.0,0.0,false,2025-12-01,7,693.0,20.7,At Risk,0.2,24.9,1
+ACC-0467,Davis-Lozano,EdTech,21-100,Malaysia,Partner,2026-05-22,2026-05-01,Growth,299.0,3588.0,true,,6,1794.0,74.2,Healthy,0.85,84.1,1
+ACC-0468,Wilkerson-Arias,E-Commerce,1-20,Indonesia,Paid Ads,2026-03-07,2026-03-01,Starter,0.0,0.0,false,2026-07-01,4,396.0,30.5,At Risk,0.2,24.3,1
+ACC-0469,Brown-Shaw,EdTech,21-100,Indonesia,Organic,2026-03-16,2026-03-01,Enterprise,999.0,11988.0,true,,8,5192.0,88.6,Healthy,0.92,75.5,0
+ACC-0470,Hughes Inc,EdTech,1-20,Singapore,Paid Ads,2025-05-04,2025-05-01,Starter,0.0,0.0,false,2025-06-01,1,99.0,29.4,At Risk,0.2,21.1,1
+ACC-0471,Walker-Flores,E-Commerce,21-100,Indonesia,Organic,2024-12-22,2024-12-01,Growth,0.0,0.0,false,2025-04-01,4,1196.0,12.5,At Risk,0.15,20.7,2
+ACC-0472,Combs Ltd,FinTech,21-100,Indonesia,Outbound,2025-08-19,2025-08-01,Growth,299.0,3588.0,true,,15,4485.0,84.9,Healthy,0.85,71.9,0
+ACC-0473,Moody-Taylor,Manufacturing,100+,Indonesia,Paid Ads,2025-09-23,2025-09-01,Enterprise,0.0,0.0,false,2026-03-01,6,5994.0,15.5,At Risk,0.24,20.3,2
+ACC-0474,Lowery-Kennedy,EdTech,1-20,Indonesia,Paid Ads,2025-03-12,2025-03-01,Starter,0.0,0.0,false,2025-05-01,2,198.0,44.2,At Risk,0.2,20.7,0
+ACC-0475,Blake Group,FinTech,1-20,Indonesia,Partner,2025-10-26,2025-10-01,Starter,0.0,0.0,false,2026-05-01,7,693.0,14.2,At Risk,0.2,20.5,2
+ACC-0476,Gilbert-Bullock,Manufacturing,100+,Indonesia,Organic,2025-06-09,2025-06-01,Enterprise,999.0,11988.0,true,,17,16983.0,73.3,Healthy,0.6,63.6,0
+ACC-0477,Scott and Sons,Logistics,21-100,Indonesia,Paid Ads,2025-11-03,2025-11-01,Growth,0.0,0.0,false,2026-10-01,11,3289.0,29.5,At Risk,0.25,44.9,1
+ACC-0478,"Bentley, Lynch and Henderson",FinTech,1-20,Philippines,Paid Ads,2025-12-11,2025-12-01,Starter,99.0,1188.0,true,,11,1089.0,81.2,Healthy,0.8,66.4,0
+ACC-0479,Young-Martinez,Healthcare,1-20,Indonesia,Paid Ads,2025-03-14,2025-03-01,Starter,0.0,0.0,false,2025-04-01,1,99.0,19.4,At Risk,0.2,35.3,3
+ACC-0480,Barnes PLC,Healthcare,1-20,Thailand,Paid Ads,2026-01-24,2026-01-01,Starter,99.0,1188.0,true,,10,990.0,89.9,Healthy,0.8,91.2,0
+ACC-0481,Brown-Copeland,EdTech,21-100,Indonesia,Partner,2026-04-14,2026-04-01,Growth,299.0,3588.0,true,,7,2093.0,82.3,Healthy,0.75,74.3,0
+ACC-0482,Carlson-Smith,FinTech,1-20,Singapore,Paid Ads,2026-01-13,2026-01-01,Starter,99.0,1188.0,true,,10,990.0,84.1,Healthy,0.8,74.6,0
+ACC-0483,"Andrews, Higgins and Carter",Logistics,21-100,Singapore,Organic,2025-03-04,2025-03-01,Enterprise,999.0,11988.0,true,,20,14380.0,79.2,Healthy,0.6267,77.8,0
+ACC-0484,Mendez and Sons,FinTech,1-20,Indonesia,Paid Ads,2026-05-18,2026-05-01,Growth,299.0,3588.0,true,,6,794.0,84.3,Healthy,0.85,70.2,0
+ACC-0485,"Butler, Beck and Miller",Logistics,1-20,Singapore,Paid Ads,2026-02-14,2026-02-01,Starter,0.0,0.0,false,2026-05-01,3,297.0,22.2,At Risk,0.2,29.2,1
+ACC-0486,Jones-Fox,Manufacturing,21-100,Indonesia,Paid Ads,2024-12-02,2024-12-01,Growth,0.0,0.0,false,2025-09-01,9,2691.0,45.9,Needs Attention,0.25,20.4,0
+ACC-0487,"Hartman, Romero and Smith",FinTech,1-20,Vietnam,Paid Ads,2026-05-16,2026-05-01,Starter,0.0,0.0,false,2026-09-01,4,396.0,34.2,At Risk,0.2,34.9,1
+ACC-0488,Williams-Hughes,Healthcare,1-20,Indonesia,Organic,2026-03-06,2026-03-01,Starter,99.0,1188.0,true,,8,792.0,80.6,Healthy,0.8,64.7,0
+ACC-0489,King-Smith,FinTech,1-20,Indonesia,Paid Ads,2024-12-25,2024-12-01,Starter,0.0,0.0,false,2025-04-01,4,396.0,22.4,At Risk,0.2,29.7,1
+ACC-0490,Cooper Ltd,Logistics,21-100,Vietnam,Organic,2025-04-05,2025-04-01,Growth,299.0,3588.0,true,,19,5681.0,93.9,Healthy,0.9,92.6,0
+ACC-0491,"Fuller, Ingram and Moss",Logistics,1-20,Malaysia,Organic,2025-07-05,2025-07-01,Starter,0.0,0.0,false,2025-10-01,3,297.0,37.5,At Risk,0.2,44.4,1
+ACC-0492,Anderson-Bell,Manufacturing,1-20,Indonesia,Paid Ads,2025-09-16,2025-09-01,Starter,0.0,0.0,false,2026-09-01,12,1188.0,20.6,At Risk,0.2,38.9,2
+ACC-0493,Li-Thompson,FinTech,1-20,Vietnam,Outbound,2026-06-20,2026-06-01,Starter,99.0,1188.0,true,,5,495.0,78.0,Healthy,0.6,77.0,0
+ACC-0494,"Marshall, Dominguez and Welch",Logistics,100+,Indonesia,Organic,2025-05-15,2025-05-01,Enterprise,0.0,0.0,false,2026-05-01,12,11988.0,47.9,Needs Attention,0.2267,28.5,0
+ACC-0495,Brown Group,EdTech,21-100,Indonesia,Organic,2025-06-09,2025-06-01,Growth,0.0,0.0,false,2025-07-01,1,299.0,16.0,At Risk,0.25,20.7,2
+ACC-0496,Carter Inc,E-Commerce,1-20,Malaysia,Outbound,2025-07-14,2025-07-01,Enterprise,999.0,11988.0,true,,16,6284.0,82.1,Healthy,0.7733,71.5,0
+ACC-0497,Blackwell LLC,Logistics,21-100,Indonesia,Outbound,2025-06-18,2025-06-01,Enterprise,999.0,11988.0,true,,17,12783.0,91.8,Healthy,0.8133,95.2,0
+ACC-0498,Robertson-Hays,Logistics,21-100,Indonesia,Partner,2025-10-15,2025-10-01,Growth,0.0,0.0,false,2025-11-01,1,299.0,25.2,At Risk,0.3,27.8,1
+ACC-0499,"Kennedy, Johnson and Lucas",EdTech,1-20,Indonesia,Paid Ads,2025-05-13,2025-05-01,Starter,0.0,0.0,false,2026-05-01,12,1188.0,33.3,At Risk,0.2,32.4,1
+ACC-0500,Kelly-Norman,E-Commerce,100+,Malaysia,Partner,2026-06-06,2026-06-01,Enterprise,999.0,11988.0,true,,5,4995.0,89.1,Healthy,0.8667,82.1,0

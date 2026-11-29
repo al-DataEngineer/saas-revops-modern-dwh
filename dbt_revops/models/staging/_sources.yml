@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: cloudpulse_raw
+    schema: raw
+    tables:
+      - name: raw_accounts
+      - name: raw_subscriptions
+      - name: raw_product_events
+      - name: raw_support_tickets
+      - name: raw_marketing_spend

@@ -1,0 +1,303 @@
+account_id,company_name,industry,country,acquisition_channel,current_plan,current_mrr,current_arr,total_active_months,latest_health_score,latest_health_status,seat_utilization_pct,latest_feature_adoption,latest_sla_breaches,recommended_action
+ACC-0170,Hooper PLC,Healthcare,Indonesia,Partner,Growth,299.0,3588.0,8,47.8,Needs Attention,60.0,62.2,1,P3 - Proactive Check-in
+ACC-0186,Johnston-Odonnell,Manufacturing,Thailand,Paid Ads,Starter,99.0,1188.0,4,51.7,Needs Attention,60.0,73.3,1,P3 - Proactive Check-in
+ACC-0260,Dean-Jimenez,E-Commerce,Malaysia,Paid Ads,Starter,99.0,1188.0,18,55.8,Needs Attention,80.0,65.0,1,P3 - Proactive Check-in
+ACC-0005,"Guzman, Hoffman and Baldwin",Manufacturing,Indonesia,Paid Ads,Starter,99.0,1188.0,7,56.1,Needs Attention,60.0,86.0,1,P3 - Proactive Check-in
+ACC-0021,Gray-Mayo,Healthcare,Singapore,Paid Ads,Starter,99.0,1188.0,3,56.3,Needs Attention,60.0,86.7,1,P3 - Proactive Check-in
+ACC-0074,"Stanley, Tucker and Lee",Healthcare,Malaysia,Partner,Enterprise,999.0,11988.0,4,61.0,Needs Attention,82.7,77.2,1,P3 - Proactive Check-in
+ACC-0462,Burch-Montoya,Healthcare,Philippines,Outbound,Enterprise,999.0,11988.0,7,61.1,Needs Attention,84.0,76.3,1,P3 - Proactive Check-in
+ACC-0116,Walker Ltd,Logistics,Singapore,Paid Ads,Starter,99.0,1188.0,22,62.8,Needs Attention,80.0,85.1,1,P3 - Proactive Check-in
+ACC-0354,"Morris, Thompson and Williams",E-Commerce,Vietnam,Paid Ads,Growth,299.0,3588.0,9,65.8,Needs Attention,65.0,80.1,1,P3 - Proactive Check-in
+ACC-0038,"Baker, Mason and White",EdTech,Thailand,Outbound,Growth,299.0,3588.0,20,67.8,Needs Attention,75.0,75.8,1,P3 - Proactive Check-in
+ACC-0036,Rodriguez-Graham,Manufacturing,Indonesia,Outbound,Starter,99.0,1188.0,14,72.7,Healthy,60.0,62.1,0,Standard Monitoring
+ACC-0272,"Suarez, Shields and Hill",E-Commerce,Singapore,Paid Ads,Starter,99.0,1188.0,5,72.8,Healthy,60.0,62.3,0,Standard Monitoring
+ACC-0077,"Woods, Calhoun and Schmidt",Logistics,Philippines,Organic,Starter,99.0,1188.0,14,73.0,Healthy,60.0,62.8,0,Standard Monitoring
+ACC-0476,Gilbert-Bullock,Manufacturing,Indonesia,Organic,Enterprise,999.0,11988.0,17,73.3,Healthy,60.0,63.6,0,Standard Monitoring
+ACC-0368,Gutierrez Group,EdTech,Indonesia,Outbound,Growth,299.0,3588.0,4,73.5,Healthy,60.0,64.3,0,Standard Monitoring
+ACC-0090,Moore-Bass,Logistics,Indonesia,Outbound,Growth,299.0,3588.0,8,73.7,Healthy,60.0,64.9,0,Standard Monitoring
+ACC-0158,"Miller, Hernandez and Reyes",E-Commerce,Thailand,Outbound,Growth,299.0,3588.0,6,74.0,Healthy,60.0,65.6,0,Standard Monitoring
+ACC-0431,"Huang, Cole and Pacheco",Healthcare,Malaysia,Outbound,Starter,99.0,1188.0,5,74.0,Healthy,60.0,65.7,0,Standard Monitoring
+ACC-0467,Davis-Lozano,EdTech,Malaysia,Partner,Growth,299.0,3588.0,6,74.2,Healthy,85.0,84.1,1,Standard Monitoring
+ACC-0208,Davis and Sons,EdTech,Singapore,Outbound,Growth,299.0,3588.0,14,74.2,Healthy,60.0,66.3,0,Standard Monitoring
+ACC-0293,Bright-Francis,FinTech,Vietnam,Organic,Starter,99.0,1188.0,3,74.2,Healthy,60.0,66.3,0,Standard Monitoring
+ACC-0340,"Wood, Ramos and Sampson",EdTech,Singapore,Organic,Starter,99.0,1188.0,14,74.2,Healthy,60.0,66.2,0,Standard Monitoring
+ACC-0018,"Flowers, Martin and Kelly",FinTech,Malaysia,Outbound,Enterprise,999.0,11988.0,24,74.5,Healthy,60.0,67.1,0,Standard Monitoring
+ACC-0327,Richards-Carson,E-Commerce,Thailand,Organic,Growth,299.0,3588.0,18,74.5,Healthy,60.0,67.2,0,Standard Monitoring
+ACC-0143,Gibson Ltd,Manufacturing,Indonesia,Outbound,Starter,99.0,1188.0,9,74.5,Healthy,60.0,67.2,0,Standard Monitoring
+ACC-0402,Thompson-James,E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,13,74.6,Healthy,60.0,67.5,0,Standard Monitoring
+ACC-0251,Moon-White,FinTech,Indonesia,Organic,Starter,99.0,1188.0,3,74.8,Healthy,60.0,68.0,0,Standard Monitoring
+ACC-0255,Roberts-Landry,Healthcare,Malaysia,Organic,Enterprise,999.0,11988.0,24,75.5,Healthy,60.0,69.9,0,Standard Monitoring
+ACC-0385,"Farmer, Dorsey and Bell",FinTech,Singapore,Partner,Growth,299.0,3588.0,12,75.7,Healthy,60.0,70.5,0,Standard Monitoring
+ACC-0181,Wells Inc,FinTech,Singapore,Paid Ads,Starter,99.0,1188.0,5,75.7,Healthy,60.0,70.7,0,Standard Monitoring
+ACC-0279,Pollard and Sons,FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,8,75.8,Healthy,65.0,65.8,0,Standard Monitoring
+ACC-0157,"Mitchell, Nelson and Flores",Healthcare,Philippines,Partner,Starter,99.0,1188.0,7,76.0,Healthy,60.0,71.4,0,Standard Monitoring
+ACC-0258,"Bryan, Smith and Booth",Healthcare,Singapore,Partner,Enterprise,999.0,11988.0,12,76.1,Healthy,66.7,65.1,0,Standard Monitoring
+ACC-0361,Henry Group,E-Commerce,Indonesia,Organic,Growth,299.0,3588.0,3,76.1,Healthy,60.0,71.7,0,Standard Monitoring
+ACC-0034,Frazier Inc,Logistics,Malaysia,Outbound,Starter,99.0,1188.0,12,76.2,Healthy,60.0,72.1,0,Standard Monitoring
+ACC-0078,Yu Inc,E-Commerce,Thailand,Organic,Enterprise,999.0,11988.0,22,76.4,Healthy,64.0,68.6,0,Standard Monitoring
+ACC-0285,Garcia-Lozano,Manufacturing,Indonesia,Paid Ads,Starter,99.0,1188.0,8,76.4,Healthy,60.0,72.6,0,Standard Monitoring
+ACC-0136,"Lawson, Morris and Ramos",E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,17,76.7,Healthy,60.0,73.5,0,Standard Monitoring
+ACC-0066,Morton-Chase,Healthcare,Malaysia,Outbound,Starter,99.0,1188.0,4,76.7,Healthy,60.0,73.5,0,Standard Monitoring
+ACC-0305,"Evans, Hayden and Vaughn",E-Commerce,Indonesia,Partner,Starter,99.0,1188.0,16,76.8,Healthy,60.0,73.6,0,Standard Monitoring
+ACC-0152,"Simmons, Meadows and Griffin",FinTech,Thailand,Outbound,Enterprise,999.0,11988.0,10,76.9,Healthy,65.3,68.7,0,Standard Monitoring
+ACC-0104,"Tran, Jordan and Williams",Manufacturing,Indonesia,Partner,Enterprise,999.0,11988.0,16,77.1,Healthy,64.0,70.5,0,Standard Monitoring
+ACC-0061,"Brown, Valdez and Lucas",FinTech,Singapore,Organic,Enterprise,999.0,11988.0,8,77.3,Healthy,60.0,75.1,0,Standard Monitoring
+ACC-0240,"Walker, Hernandez and Baker",Healthcare,Indonesia,Organic,Enterprise,999.0,11988.0,4,77.3,Healthy,66.7,68.5,0,Standard Monitoring
+ACC-0290,"James, Stewart and Higgins",FinTech,Indonesia,Partner,Growth,299.0,3588.0,9,77.5,Healthy,65.0,70.6,0,Standard Monitoring
+ACC-0215,"Washington, Hardy and Bray",EdTech,Indonesia,Paid Ads,Starter,99.0,1188.0,4,77.6,Healthy,60.0,75.9,0,Standard Monitoring
+ACC-0420,Thompson Ltd,Logistics,Indonesia,Organic,Growth,299.0,3588.0,3,77.7,Healthy,60.0,76.3,0,Standard Monitoring
+ACC-0249,Johnston-Hines,Manufacturing,Vietnam,Paid Ads,Starter,99.0,1188.0,12,77.7,Healthy,60.0,76.2,0,Standard Monitoring
+ACC-0026,Wilkerson-Day,E-Commerce,Singapore,Outbound,Growth,299.0,3588.0,24,77.9,Healthy,60.0,76.8,0,Standard Monitoring
+ACC-0286,Bowen Group,FinTech,Indonesia,Outbound,Growth,299.0,3588.0,22,78.0,Healthy,60.0,77.0,0,Standard Monitoring
+ACC-0493,Li-Thompson,FinTech,Vietnam,Outbound,Starter,99.0,1188.0,5,78.0,Healthy,60.0,77.0,0,Standard Monitoring
+ACC-0097,Wagner-King,Healthcare,Indonesia,Paid Ads,Enterprise,999.0,11988.0,21,78.1,Healthy,73.3,64.2,0,Standard Monitoring
+ACC-0245,"Fernandez, Kim and George",Healthcare,Vietnam,Paid Ads,Growth,299.0,3588.0,8,78.1,Healthy,60.0,77.3,0,Standard Monitoring
+ACC-0073,Henderson-Bernard,E-Commerce,Malaysia,Paid Ads,Starter,99.0,1188.0,14,78.2,Healthy,60.0,77.8,0,Standard Monitoring
+ACC-0291,Brennan-Johnson,FinTech,Indonesia,Paid Ads,Enterprise,999.0,11988.0,16,78.3,Healthy,72.0,66.1,0,Standard Monitoring
+ACC-0224,Wilson-Jones,EdTech,Indonesia,Partner,Enterprise,999.0,11988.0,8,78.6,Healthy,66.7,72.2,0,Standard Monitoring
+ACC-0429,Gilbert PLC,Healthcare,Malaysia,Paid Ads,Starter,99.0,1188.0,12,78.7,Healthy,60.0,79.2,0,Standard Monitoring
+ACC-0070,Hancock Inc,Manufacturing,Indonesia,Paid Ads,Enterprise,999.0,11988.0,19,78.8,Healthy,61.3,78.0,0,Standard Monitoring
+ACC-0294,Good-Hodges,Manufacturing,Indonesia,Partner,Starter,99.0,1188.0,10,78.8,Healthy,60.0,79.3,0,Standard Monitoring
+ACC-0263,Martinez-Dudley,E-Commerce,Indonesia,Outbound,Enterprise,999.0,11988.0,12,78.9,Healthy,62.7,77.1,0,Standard Monitoring
+ACC-0423,"Downs, Morris and Maddox",EdTech,Thailand,Outbound,Enterprise,999.0,11988.0,12,78.9,Healthy,77.3,62.4,0,Standard Monitoring
+ACC-0275,Monroe-Carpenter,Manufacturing,Indonesia,Organic,Growth,299.0,3588.0,13,79.1,Healthy,75.0,65.2,0,Standard Monitoring
+ACC-0075,Novak PLC,E-Commerce,Malaysia,Outbound,Enterprise,999.0,11988.0,16,79.2,Healthy,68.0,72.6,0,Standard Monitoring
+ACC-0483,"Andrews, Higgins and Carter",Logistics,Singapore,Organic,Enterprise,999.0,11988.0,20,79.2,Healthy,62.7,77.8,0,Standard Monitoring
+ACC-0460,"Valentine, Joyce and Murray",Healthcare,Philippines,Outbound,Enterprise,999.0,11988.0,16,79.4,Healthy,64.0,77.1,0,Standard Monitoring
+ACC-0359,"Turner, Schneider and Johnson",Manufacturing,Indonesia,Partner,Starter,99.0,1188.0,5,79.5,Healthy,60.0,81.5,0,Standard Monitoring
+ACC-0175,Ramirez-Bean,Manufacturing,Singapore,Outbound,Enterprise,999.0,11988.0,6,79.6,Healthy,64.0,77.7,0,Standard Monitoring
+ACC-0406,Atkins PLC,E-Commerce,Malaysia,Partner,Enterprise,999.0,11988.0,3,79.7,Healthy,66.7,75.3,0,Standard Monitoring
+ACC-0395,"Ramos, Nelson and Fischer",EdTech,Malaysia,Organic,Enterprise,999.0,11988.0,15,79.7,Healthy,69.3,72.8,0,Standard Monitoring
+ACC-0009,Garcia-James,Logistics,Philippines,Outbound,Growth,299.0,3588.0,16,79.7,Healthy,70.0,72.1,0,Standard Monitoring
+ACC-0178,Walker-Jones,Healthcare,Vietnam,Organic,Enterprise,999.0,11988.0,22,79.8,Healthy,64.0,78.3,0,Standard Monitoring
+ACC-0244,Lyons-Bender,Healthcare,Singapore,Organic,Growth,299.0,3588.0,9,79.8,Healthy,80.0,62.4,0,Standard Monitoring
+ACC-0082,Sandoval-Cunningham,Manufacturing,Indonesia,Paid Ads,Starter,99.0,1188.0,10,79.8,Healthy,80.0,62.4,0,Standard Monitoring
+ACC-0307,Castaneda-Rodriguez,Healthcare,Indonesia,Partner,Starter,99.0,1188.0,16,79.8,Healthy,80.0,62.4,0,Standard Monitoring
+ACC-0122,Johnson-Carlson,Healthcare,Vietnam,Outbound,Growth,299.0,3588.0,3,79.9,Healthy,60.0,82.7,0,Standard Monitoring
+ACC-0044,Allen-Allen,E-Commerce,Indonesia,Organic,Enterprise,999.0,11988.0,14,80.0,Healthy,66.7,76.2,0,Standard Monitoring
+ACC-0444,Collins Group,FinTech,Indonesia,Organic,Starter,99.0,1188.0,13,80.0,Healthy,60.0,82.8,0,Standard Monitoring
+ACC-0353,Smith and Sons,Logistics,Malaysia,Outbound,Enterprise,999.0,11988.0,18,80.2,Healthy,68.0,75.3,0,Standard Monitoring
+ACC-0439,Davis-Gregory,FinTech,Indonesia,Outbound,Growth,299.0,3588.0,3,80.2,Healthy,80.0,63.5,0,Standard Monitoring
+ACC-0373,Reynolds Ltd,E-Commerce,Indonesia,Outbound,Starter,99.0,1188.0,8,80.2,Healthy,80.0,63.5,0,Standard Monitoring
+ACC-0128,Diaz Inc,E-Commerce,Singapore,Organic,Growth,299.0,3588.0,3,80.3,Healthy,60.0,83.8,0,Standard Monitoring
+ACC-0166,Medina-Navarro,FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,5,80.4,Healthy,80.0,64.0,0,Standard Monitoring
+ACC-0095,Campbell-Clark,Healthcare,Singapore,Organic,Enterprise,999.0,11988.0,16,80.6,Healthy,64.0,80.5,0,Standard Monitoring
+ACC-0298,Schmidt PLC,FinTech,Indonesia,Outbound,Starter,99.0,1188.0,8,80.6,Healthy,60.0,84.6,0,Standard Monitoring
+ACC-0488,Williams-Hughes,Healthcare,Indonesia,Organic,Starter,99.0,1188.0,8,80.6,Healthy,80.0,64.7,0,Standard Monitoring
+ACC-0300,Harvey-Allen,Manufacturing,Malaysia,Paid Ads,Enterprise,999.0,11988.0,7,80.7,Healthy,77.3,67.6,0,Standard Monitoring
+ACC-0274,Hoover-Campbell,EdTech,Indonesia,Paid Ads,Enterprise,999.0,11988.0,4,80.7,Healthy,80.0,64.9,0,Standard Monitoring
+ACC-0059,Lee-Davis,FinTech,Indonesia,Organic,Enterprise,999.0,11988.0,11,80.7,Healthy,65.3,79.5,0,Standard Monitoring
+ACC-0405,Graham Group,Logistics,Indonesia,Outbound,Enterprise,999.0,11988.0,10,80.7,Healthy,76.0,68.8,0,Standard Monitoring
+ACC-0268,Jimenez Ltd,EdTech,Vietnam,Partner,Growth,299.0,3588.0,3,80.8,Healthy,80.0,65.2,0,Standard Monitoring
+ACC-0183,Jackson-Lawson,Logistics,Indonesia,Outbound,Growth,299.0,3588.0,4,80.8,Healthy,65.0,80.1,0,Standard Monitoring
+ACC-0254,"Garcia, Martin and Jenkins",EdTech,Indonesia,Organic,Enterprise,999.0,11988.0,14,80.9,Healthy,82.7,62.8,0,Standard Monitoring
+ACC-0416,"Hicks, Bullock and Bailey",Logistics,Singapore,Outbound,Enterprise,999.0,11988.0,7,80.9,Healthy,74.7,70.8,0,Standard Monitoring
+ACC-0239,"Guerrero, Peck and Coleman",E-Commerce,Singapore,Outbound,Growth,299.0,3588.0,12,80.9,Healthy,80.0,65.3,0,Standard Monitoring
+ACC-0222,Harrison-Alexander,Manufacturing,Vietnam,Paid Ads,Starter,99.0,1188.0,21,80.9,Healthy,80.0,65.4,0,Standard Monitoring
+ACC-0344,Davis-Lewis,Healthcare,Indonesia,Organic,Growth,299.0,3588.0,6,81.0,Healthy,80.0,65.6,0,Standard Monitoring
+ACC-0419,Morrison Ltd,Healthcare,Indonesia,Organic,Enterprise,999.0,11988.0,13,81.1,Healthy,68.0,78.0,0,Standard Monitoring
+ACC-0478,"Bentley, Lynch and Henderson",FinTech,Philippines,Paid Ads,Starter,99.0,1188.0,11,81.2,Healthy,80.0,66.4,0,Standard Monitoring
+ACC-0287,"Booker, Jones and Harrington",FinTech,Indonesia,Paid Ads,Starter,99.0,1188.0,6,81.2,Healthy,80.0,66.2,0,Standard Monitoring
+ACC-0131,"Parker, Ortiz and Powell",FinTech,Thailand,Organic,Enterprise,999.0,11988.0,8,81.5,Healthy,66.7,80.6,0,Standard Monitoring
+ACC-0457,Bishop-Goodwin,Manufacturing,Thailand,Organic,Enterprise,999.0,11988.0,11,81.5,Healthy,69.3,77.9,0,Standard Monitoring
+ACC-0377,Schmitt PLC,E-Commerce,Thailand,Paid Ads,Starter,99.0,1188.0,5,81.5,Healthy,60.0,87.0,0,Standard Monitoring
+ACC-0301,"Thomas, Murray and King",EdTech,Indonesia,Outbound,Starter,99.0,1188.0,6,81.5,Healthy,80.0,67.0,0,Standard Monitoring
+ACC-0445,"Conner, Li and Santiago",Healthcare,Indonesia,Outbound,Enterprise,999.0,11988.0,21,81.6,Healthy,73.3,74.0,0,Standard Monitoring
+ACC-0371,Mcdaniel Group,Logistics,Indonesia,Paid Ads,Starter,99.0,1188.0,12,81.6,Healthy,80.0,67.3,0,Standard Monitoring
+ACC-0191,Reed Group,Manufacturing,Malaysia,Organic,Enterprise,999.0,11988.0,14,81.7,Healthy,61.3,86.4,0,Standard Monitoring
+ACC-0392,Ware and Sons,E-Commerce,Philippines,Organic,Starter,99.0,1188.0,7,81.7,Healthy,80.0,67.6,0,Standard Monitoring
+ACC-0041,Ryan PLC,Logistics,Singapore,Outbound,Starter,99.0,1188.0,17,81.7,Healthy,80.0,67.7,0,Standard Monitoring
+ACC-0415,Dixon Inc,Logistics,Indonesia,Outbound,Growth,299.0,3588.0,21,81.8,Healthy,75.0,73.1,0,Standard Monitoring
+ACC-0381,"Richardson, Farmer and Andrews",Logistics,Malaysia,Organic,Starter,99.0,1188.0,9,81.8,Healthy,60.0,87.9,0,Standard Monitoring
+ACC-0432,"Lopez, Jacobs and Mason",FinTech,Singapore,Organic,Growth,299.0,3588.0,15,81.9,Healthy,70.0,78.4,0,Standard Monitoring
+ACC-0328,Rodriguez-Hall,Manufacturing,Indonesia,Organic,Growth,299.0,3588.0,10,81.9,Healthy,65.0,83.2,0,Standard Monitoring
+ACC-0022,"Watts, Robinson and Nguyen",FinTech,Indonesia,Partner,Enterprise,999.0,11988.0,15,82.0,Healthy,81.3,67.2,0,Standard Monitoring
+ACC-0404,Jones-Hensley,FinTech,Indonesia,Partner,Enterprise,999.0,11988.0,23,82.0,Healthy,77.3,71.1,0,Standard Monitoring
+ACC-0060,Gomez-Jenkins,E-Commerce,Indonesia,Paid Ads,Growth,299.0,3588.0,5,82.0,Healthy,75.0,73.7,0,Standard Monitoring
+ACC-0496,Carter Inc,E-Commerce,Malaysia,Outbound,Enterprise,999.0,11988.0,16,82.1,Healthy,77.3,71.5,0,Standard Monitoring
+ACC-0172,"Alvarado, Miller and Patterson",Manufacturing,Malaysia,Organic,Enterprise,999.0,11988.0,6,82.2,Healthy,61.3,87.9,0,Standard Monitoring
+ACC-0213,Stewart Ltd,FinTech,Indonesia,Organic,Enterprise,999.0,11988.0,15,82.2,Healthy,84.0,65.2,0,Standard Monitoring
+ACC-0156,Hill Inc,Logistics,Singapore,Organic,Enterprise,999.0,11988.0,22,82.2,Healthy,80.0,69.2,0,Standard Monitoring
+ACC-0039,Harrell LLC,Manufacturing,Thailand,Partner,Growth,299.0,3588.0,4,82.2,Healthy,80.0,69.1,0,Standard Monitoring
+ACC-0481,Brown-Copeland,EdTech,Indonesia,Partner,Growth,299.0,3588.0,7,82.3,Healthy,75.0,74.3,0,Standard Monitoring
+ACC-0401,Wilson-Jimenez,EdTech,Indonesia,Paid Ads,Growth,299.0,3588.0,18,82.3,Healthy,85.0,64.3,0,Standard Monitoring
+ACC-0148,"Holmes, Williams and Wright",Manufacturing,Vietnam,Paid Ads,Growth,299.0,3588.0,15,82.3,Healthy,80.0,69.5,0,Standard Monitoring
+ACC-0155,"Ramirez, Strickland and Washington",FinTech,Indonesia,Outbound,Growth,299.0,3588.0,15,82.4,Healthy,65.0,84.8,0,Standard Monitoring
+ACC-0237,Warner-Gibson,Healthcare,Indonesia,Organic,Enterprise,999.0,11988.0,10,82.5,Healthy,62.7,87.4,0,Standard Monitoring
+ACC-0146,Stafford Inc,Manufacturing,Indonesia,Paid Ads,Enterprise,999.0,11988.0,11,82.5,Healthy,65.3,84.6,0,Standard Monitoring
+ACC-0299,"Sparks, Jackson and Miller",Manufacturing,Indonesia,Outbound,Growth,299.0,3588.0,8,82.5,Healthy,75.0,75.0,0,Standard Monitoring
+ACC-0004,Davis and Sons,FinTech,Indonesia,Outbound,Starter,99.0,1188.0,4,82.5,Healthy,80.0,70.0,0,Standard Monitoring
+ACC-0091,"Turner, Riggs and Roman",E-Commerce,Malaysia,Outbound,Enterprise,999.0,11988.0,22,82.6,Healthy,61.3,89.0,0,Standard Monitoring
+ACC-0330,Herman-Walker,Logistics,Indonesia,Organic,Growth,299.0,3588.0,8,82.6,Healthy,65.0,85.2,0,Standard Monitoring
+ACC-0093,"Garcia, Humphrey and Baker",E-Commerce,Thailand,Paid Ads,Starter,99.0,1188.0,11,82.6,Healthy,60.0,90.3,0,Standard Monitoring
+ACC-0308,Armstrong-Andrews,Healthcare,Thailand,Outbound,Enterprise,999.0,11988.0,13,82.7,Healthy,88.0,62.7,0,Standard Monitoring
+ACC-0121,White-Estes,FinTech,Philippines,Partner,Enterprise,999.0,11988.0,19,82.7,Healthy,69.3,81.1,0,Standard Monitoring
+ACC-0399,"Brown, Harris and Dougherty",Healthcare,Philippines,Paid Ads,Growth,299.0,3588.0,13,82.7,Healthy,60.0,90.7,0,Standard Monitoring
+ACC-0057,"Washington, Ryan and Cummings",E-Commerce,Vietnam,Organic,Enterprise,999.0,11988.0,20,82.8,Healthy,62.7,88.1,0,Standard Monitoring
+ACC-0367,"Le, Lewis and Hayes",Logistics,Indonesia,Outbound,Growth,299.0,3588.0,24,82.8,Healthy,70.0,80.8,0,Standard Monitoring
+ACC-0160,Russell-Daniels,EdTech,Philippines,Outbound,Growth,299.0,3588.0,9,82.8,Healthy,80.0,70.9,0,Standard Monitoring
+ACC-0113,"Rodriguez, Brennan and Garrison",E-Commerce,Indonesia,Partner,Growth,299.0,3588.0,6,82.8,Healthy,70.0,80.8,0,Standard Monitoring
+ACC-0200,Christensen PLC,Logistics,Indonesia,Paid Ads,Starter,99.0,1188.0,9,82.8,Healthy,60.0,90.8,0,Standard Monitoring
+ACC-0464,Spencer-Garcia,Manufacturing,Indonesia,Organic,Enterprise,999.0,11988.0,7,83.0,Healthy,62.7,88.7,0,Standard Monitoring
+ACC-0071,Gray Group,Manufacturing,Indonesia,Partner,Starter,99.0,1188.0,3,83.0,Healthy,60.0,91.5,0,Standard Monitoring
+ACC-0047,Anderson Group,Manufacturing,Singapore,Organic,Enterprise,999.0,11988.0,11,83.1,Healthy,81.3,70.3,0,Standard Monitoring
+ACC-0312,Parsons-Hall,E-Commerce,Indonesia,Partner,Enterprise,999.0,11988.0,5,83.1,Healthy,84.0,67.6,0,Standard Monitoring
+ACC-0219,Williams-Brown,Healthcare,Philippines,Partner,Enterprise,999.0,11988.0,4,83.1,Healthy,68.0,83.7,0,Standard Monitoring
+ACC-0100,Walsh LLC,Healthcare,Vietnam,Organic,Growth,299.0,3588.0,13,83.1,Healthy,70.0,81.6,0,Standard Monitoring
+ACC-0267,Valentine-Holland,Healthcare,Singapore,Outbound,Growth,299.0,3588.0,22,83.1,Healthy,85.0,66.7,0,Standard Monitoring
+ACC-0338,Bass PLC,E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,11,83.1,Healthy,80.0,71.8,0,Standard Monitoring
+ACC-0223,Sheppard LLC,E-Commerce,Indonesia,Partner,Enterprise,999.0,11988.0,21,83.2,Healthy,64.0,88.0,0,Standard Monitoring
+ACC-0435,"Kim, Gonzales and Mills",Logistics,Singapore,Paid Ads,Starter,99.0,1188.0,17,83.2,Healthy,80.0,72.0,0,Standard Monitoring
+ACC-0013,Arnold Ltd,Manufacturing,Indonesia,Organic,Enterprise,999.0,11988.0,20,83.3,Healthy,81.3,71.0,0,Standard Monitoring
+ACC-0174,Lewis-Murphy,Manufacturing,Indonesia,Organic,Enterprise,999.0,11988.0,6,83.4,Healthy,69.3,83.1,0,Standard Monitoring
+ACC-0363,"Hernandez, Martinez and Weber",Healthcare,Indonesia,Organic,Enterprise,999.0,11988.0,23,83.4,Healthy,74.7,78.0,0,Standard Monitoring
+ACC-0063,Wright and Sons,Healthcare,Thailand,Paid Ads,Starter,99.0,1188.0,8,83.5,Healthy,80.0,72.8,0,Standard Monitoring
+ACC-0296,Williams Inc,EdTech,Singapore,Paid Ads,Starter,99.0,1188.0,20,83.7,Healthy,60.0,93.5,0,Standard Monitoring
+ACC-0164,Smith-Bell,E-Commerce,Malaysia,Partner,Enterprise,999.0,11988.0,23,83.8,Healthy,65.3,88.3,0,Standard Monitoring
+ACC-0054,"Robinson, Jones and Welch",EdTech,Singapore,Organic,Enterprise,999.0,11988.0,4,83.8,Healthy,81.3,72.4,0,Standard Monitoring
+ACC-0269,Hicks-Hill,EdTech,Malaysia,Outbound,Growth,299.0,3588.0,16,83.8,Healthy,60.0,93.7,0,Standard Monitoring
+ACC-0257,Cordova Group,EdTech,Philippines,Paid Ads,Growth,299.0,3588.0,12,83.8,Healthy,90.0,63.8,0,Standard Monitoring
+ACC-0314,Byrd-Le,Logistics,Malaysia,Partner,Enterprise,999.0,11988.0,5,83.9,Healthy,70.7,83.4,0,Standard Monitoring
+ACC-0094,Newton and Sons,E-Commerce,Singapore,Partner,Growth,299.0,3588.0,5,83.9,Healthy,60.0,94.1,0,Standard Monitoring
+ACC-0159,Mccarthy Inc,Logistics,Indonesia,Outbound,Starter,99.0,1188.0,19,84.0,Healthy,60.0,94.3,0,Standard Monitoring
+ACC-0229,Rowe Group,Manufacturing,Philippines,Paid Ads,Starter,99.0,1188.0,5,84.0,Healthy,80.0,74.2,0,Standard Monitoring
+ACC-0235,Ortiz Ltd,Healthcare,Vietnam,Partner,Enterprise,999.0,11988.0,18,84.1,Healthy,89.3,65.1,0,Standard Monitoring
+ACC-0482,Carlson-Smith,FinTech,Singapore,Paid Ads,Starter,99.0,1188.0,10,84.1,Healthy,80.0,74.6,0,Standard Monitoring
+ACC-0484,Mendez and Sons,FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,6,84.3,Healthy,85.0,70.2,0,Standard Monitoring
+ACC-0337,"Newton, Moore and Perry",Healthcare,Indonesia,Paid Ads,Growth,299.0,3588.0,18,84.4,Healthy,70.0,85.5,0,Standard Monitoring
+ACC-0319,Buchanan LLC,Manufacturing,Vietnam,Organic,Growth,299.0,3588.0,20,84.4,Healthy,75.0,80.3,0,Standard Monitoring
+ACC-0154,Green-Wright,Manufacturing,Indonesia,Paid Ads,Growth,299.0,3588.0,21,84.4,Healthy,80.0,75.3,0,Standard Monitoring
+ACC-0413,"Miller, Harrell and Reese",Manufacturing,Vietnam,Partner,Enterprise,999.0,11988.0,24,84.5,Healthy,76.0,79.8,0,Standard Monitoring
+ACC-0107,"Wright, Garcia and Deleon",E-Commerce,Indonesia,Organic,Growth,299.0,3588.0,21,84.5,Healthy,90.0,65.7,0,Standard Monitoring
+ACC-0387,"Morales, Thomas and Schultz",Logistics,Indonesia,Outbound,Growth,299.0,3588.0,8,84.5,Healthy,65.0,90.8,0,Standard Monitoring
+ACC-0202,White-Lewis,Healthcare,Indonesia,Paid Ads,Growth,299.0,3588.0,3,84.5,Healthy,85.0,70.8,0,Standard Monitoring
+ACC-0453,Harper and Sons,E-Commerce,Indonesia,Organic,Enterprise,999.0,11988.0,19,84.6,Healthy,78.7,77.3,0,Standard Monitoring
+ACC-0256,"Johnson, Miller and King",Manufacturing,Singapore,Organic,Growth,299.0,3588.0,9,84.6,Healthy,70.0,86.0,0,Standard Monitoring
+ACC-0441,"Marks, Cook and Aguilar",FinTech,Indonesia,Partner,Enterprise,999.0,11988.0,21,84.7,Healthy,68.0,88.2,0,Standard Monitoring
+ACC-0276,"Burns, Hernandez and Ryan",FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,15,84.7,Healthy,85.0,71.2,0,Standard Monitoring
+ACC-0323,Taylor and Sons,Logistics,Indonesia,Outbound,Growth,299.0,3588.0,23,84.7,Healthy,90.0,66.3,0,Standard Monitoring
+ACC-0030,"Snyder, Campos and Callahan",Manufacturing,Singapore,Partner,Growth,299.0,3588.0,9,84.7,Healthy,90.0,66.4,0,Standard Monitoring
+ACC-0403,"Hall, Hansen and Barnett",E-Commerce,Singapore,Organic,Growth,299.0,3588.0,18,84.7,Healthy,70.0,86.4,0,Standard Monitoring
+ACC-0020,"Reid, Ferguson and Sanchez",Logistics,Singapore,Paid Ads,Starter,99.0,1188.0,5,84.7,Healthy,80.0,76.3,0,Standard Monitoring
+ACC-0024,Morales-Jones,E-Commerce,Malaysia,Organic,Enterprise,999.0,11988.0,20,84.8,Healthy,74.7,82.0,0,Standard Monitoring
+ACC-0099,Williams-Cook,Healthcare,Indonesia,Partner,Starter,99.0,1188.0,3,84.8,Healthy,80.0,76.7,0,Standard Monitoring
+ACC-0472,Combs Ltd,FinTech,Indonesia,Outbound,Growth,299.0,3588.0,15,84.9,Healthy,85.0,71.9,0,Standard Monitoring
+ACC-0163,"Smith, Gilmore and Johnston",Manufacturing,Malaysia,Outbound,Growth,299.0,3588.0,10,84.9,Healthy,75.0,81.9,0,Standard Monitoring
+ACC-0303,Santana-Byrd,EdTech,Indonesia,Organic,Starter,99.0,1188.0,15,84.9,Healthy,80.0,76.8,0,Standard Monitoring
+ACC-0440,King-York,EdTech,Thailand,Partner,Enterprise,999.0,11988.0,21,85.0,Healthy,84.0,73.2,0,Standard Monitoring
+ACC-0396,Reed Inc,Manufacturing,Indonesia,Paid Ads,Growth,299.0,3588.0,13,85.0,Healthy,65.0,92.0,0,Upsell Candidate
+ACC-0365,"Phillips, Wagner and Jordan",FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,19,85.0,Healthy,85.0,72.0,0,Upsell Candidate
+ACC-0341,Garcia-Jennings,EdTech,Indonesia,Organic,Enterprise,999.0,11988.0,8,85.1,Healthy,78.7,78.7,0,Standard Monitoring
+ACC-0052,Walker LLC,E-Commerce,Singapore,Outbound,Enterprise,999.0,11988.0,24,85.1,Healthy,72.0,85.3,0,Standard Monitoring
+ACC-0334,Davis PLC,E-Commerce,Indonesia,Organic,Enterprise,999.0,11988.0,14,85.1,Healthy,61.3,96.0,0,Standard Monitoring
+ACC-0015,Williams and Sons,E-Commerce,Indonesia,Outbound,Starter,99.0,1188.0,19,85.1,Healthy,80.0,77.3,0,Upsell Candidate
+ACC-0324,"Ramsey, Whitney and Coffey",EdTech,Malaysia,Outbound,Enterprise,999.0,11988.0,16,85.3,Healthy,62.7,95.2,0,Standard Monitoring
+ACC-0006,"Gardner, Robinson and Lawrence",FinTech,Singapore,Partner,Growth,299.0,3588.0,9,85.3,Healthy,85.0,73.0,0,Upsell Candidate
+ACC-0012,Dudley Group,Manufacturing,Indonesia,Outbound,Enterprise,999.0,11988.0,18,85.4,Healthy,62.7,95.6,0,Standard Monitoring
+ACC-0417,"Mullen, Brewer and Hernandez",Manufacturing,Indonesia,Outbound,Enterprise,999.0,11988.0,19,85.4,Healthy,69.3,88.9,0,Standard Monitoring
+ACC-0045,"Arroyo, Miller and Tucker",Logistics,Indonesia,Outbound,Starter,99.0,1188.0,15,85.4,Healthy,80.0,78.2,0,Upsell Candidate
+ACC-0209,Holt-Torres,FinTech,Indonesia,Paid Ads,Enterprise,999.0,11988.0,24,85.5,Healthy,78.7,79.8,0,Standard Monitoring
+ACC-0382,Bruce-Villegas,Healthcare,Indonesia,Outbound,Enterprise,999.0,11988.0,11,85.5,Healthy,69.3,89.2,0,Standard Monitoring
+ACC-0278,Gibson-Morris,Manufacturing,Indonesia,Outbound,Enterprise,999.0,11988.0,23,85.5,Healthy,76.0,82.5,0,Standard Monitoring
+ACC-0454,White Ltd,FinTech,Indonesia,Partner,Growth,299.0,3588.0,8,85.5,Healthy,80.0,78.7,0,Upsell Candidate
+ACC-0438,"Williams, Mccoy and Cook",E-Commerce,Thailand,Organic,Growth,299.0,3588.0,5,85.6,Healthy,75.0,83.9,0,Upsell Candidate
+ACC-0185,Rodriguez-Johnson,EdTech,Malaysia,Outbound,Enterprise,999.0,11988.0,7,85.8,Healthy,88.0,71.4,0,Standard Monitoring
+ACC-0137,"Lewis, Kennedy and Santana",Manufacturing,Thailand,Paid Ads,Enterprise,999.0,11988.0,11,85.8,Healthy,70.7,88.7,0,Standard Monitoring
+ACC-0261,Wolf-Harris,Healthcare,Malaysia,Partner,Growth,299.0,3588.0,14,85.8,Healthy,65.0,94.5,0,Upsell Candidate
+ACC-0425,Welch-Hogan,FinTech,Indonesia,Organic,Enterprise,999.0,11988.0,20,85.9,Healthy,96.0,63.7,0,Standard Monitoring
+ACC-0414,Cook and Sons,Logistics,Malaysia,Organic,Starter,99.0,1188.0,8,85.9,Healthy,80.0,79.6,0,Upsell Candidate
+ACC-0206,Freeman-Chang,Manufacturing,Malaysia,Partner,Growth,299.0,3588.0,14,86.0,Healthy,70.0,89.9,0,Upsell Candidate
+ACC-0411,Kim Inc,E-Commerce,Indonesia,Organic,Growth,299.0,3588.0,6,86.1,Healthy,70.0,90.2,0,Upsell Candidate
+ACC-0302,Estrada-Nolan,Logistics,Indonesia,Partner,Growth,299.0,3588.0,21,86.3,Healthy,75.0,86.0,0,Upsell Candidate
+ACC-0228,"Duran, Obrien and Gibbs",FinTech,Singapore,Partner,Enterprise,999.0,11988.0,22,86.4,Healthy,77.3,83.7,0,Standard Monitoring
+ACC-0345,"Harper, Smith and Buchanan",EdTech,Singapore,Organic,Growth,299.0,3588.0,12,86.4,Healthy,75.0,86.2,0,Upsell Candidate
+ACC-0248,"Matthews, Smith and Hubbard",Healthcare,Vietnam,Outbound,Starter,99.0,1188.0,6,86.5,Healthy,80.0,81.4,0,Upsell Candidate
+ACC-0127,"Mcdaniel, Bentley and Mclaughlin",Manufacturing,Singapore,Paid Ads,Growth,299.0,3588.0,3,86.6,Healthy,80.0,81.6,0,Upsell Candidate
+ACC-0375,"Hoffman, Santiago and Jenkins",EdTech,Singapore,Paid Ads,Starter,99.0,1188.0,11,86.6,Healthy,80.0,81.7,0,Upsell Candidate
+ACC-0145,Hernandez Ltd,E-Commerce,Singapore,Outbound,Starter,99.0,1188.0,12,86.8,Healthy,80.0,82.2,0,Upsell Candidate
+ACC-0067,Williams PLC,Logistics,Indonesia,Outbound,Enterprise,999.0,11988.0,15,86.9,Healthy,90.7,71.8,0,Standard Monitoring
+ACC-0339,Crosby-Ramirez,EdTech,Singapore,Partner,Growth,299.0,3588.0,9,86.9,Healthy,75.0,87.7,0,Upsell Candidate
+ACC-0089,Suarez LLC,Manufacturing,Singapore,Organic,Enterprise,999.0,11988.0,18,87.0,Healthy,85.3,77.6,0,Standard Monitoring
+ACC-0333,Torres Group,E-Commerce,Philippines,Paid Ads,Enterprise,999.0,11988.0,15,87.0,Healthy,84.0,78.9,0,Standard Monitoring
+ACC-0366,"Wilson, Pena and Rich",Healthcare,Philippines,Outbound,Enterprise,999.0,11988.0,8,87.0,Healthy,80.0,82.8,0,Standard Monitoring
+ACC-0134,"Carroll, Sullivan and Bass",EdTech,Malaysia,Partner,Enterprise,999.0,11988.0,11,87.1,Healthy,73.3,89.8,0,Standard Monitoring
+ACC-0348,Willis and Sons,Logistics,Indonesia,Organic,Growth,299.0,3588.0,6,87.1,Healthy,85.0,78.1,0,Upsell Candidate
+ACC-0247,Davis Ltd,EdTech,Singapore,Organic,Growth,299.0,3588.0,20,87.1,Healthy,85.0,78.1,0,Upsell Candidate
+ACC-0125,Scott Ltd,Healthcare,Thailand,Paid Ads,Enterprise,999.0,11988.0,10,87.2,Healthy,70.7,92.9,0,Standard Monitoring
+ACC-0055,Jones Inc,Manufacturing,Indonesia,Paid Ads,Enterprise,999.0,11988.0,10,87.3,Healthy,74.7,89.1,0,Standard Monitoring
+ACC-0362,Lam LLC,Manufacturing,Indonesia,Organic,Starter,99.0,1188.0,3,87.4,Healthy,80.0,84.0,0,Upsell Candidate
+ACC-0017,James Group,Manufacturing,Indonesia,Outbound,Starter,99.0,1188.0,22,87.6,Healthy,80.0,84.7,0,Upsell Candidate
+ACC-0357,Hayes and Sons,FinTech,Indonesia,Paid Ads,Enterprise,999.0,11988.0,6,87.7,Healthy,76.0,88.9,0,Standard Monitoring
+ACC-0332,"Turner, Ortiz and Taylor",Healthcare,Philippines,Organic,Enterprise,999.0,11988.0,21,87.9,Healthy,93.3,72.0,0,Standard Monitoring
+ACC-0109,Hancock and Sons,E-Commerce,Singapore,Outbound,Enterprise,999.0,11988.0,18,88.1,Healthy,96.0,69.9,0,Standard Monitoring
+ACC-0168,Johnson-Rogers,E-Commerce,Philippines,Paid Ads,Enterprise,999.0,11988.0,23,88.2,Healthy,74.7,91.5,0,Standard Monitoring
+ACC-0358,"Williams, Logan and Camacho",Logistics,Indonesia,Partner,Enterprise,999.0,11988.0,24,88.2,Healthy,96.0,70.3,0,Standard Monitoring
+ACC-0461,Strickland-Shaw,Manufacturing,Malaysia,Partner,Enterprise,999.0,11988.0,19,88.2,Healthy,81.3,84.9,0,Standard Monitoring
+ACC-0192,"Wood, Hunter and Peterson",Logistics,Singapore,Paid Ads,Growth,299.0,3588.0,10,88.2,Healthy,75.0,91.3,0,Upsell Candidate
+ACC-0126,Smith-Frost,FinTech,Indonesia,Organic,Starter,99.0,1188.0,5,88.2,Healthy,80.0,86.2,0,Upsell Candidate
+ACC-0119,May-Ross,Manufacturing,Philippines,Outbound,Enterprise,999.0,11988.0,4,88.3,Healthy,81.3,85.2,0,Standard Monitoring
+ACC-0087,"Ferrell, Jones and Lewis",Manufacturing,Indonesia,Outbound,Starter,99.0,1188.0,18,88.3,Healthy,80.0,86.7,0,Upsell Candidate
+ACC-0393,Webster Inc,EdTech,Singapore,Paid Ads,Enterprise,999.0,11988.0,13,88.4,Healthy,81.3,85.4,0,Standard Monitoring
+ACC-0019,"Adams, Zuniga and Wong",E-Commerce,Singapore,Organic,Growth,299.0,3588.0,24,88.5,Healthy,90.0,77.2,0,Upsell Candidate
+ACC-0318,Burgess-Thompson,Healthcare,Indonesia,Outbound,Enterprise,999.0,11988.0,20,88.6,Healthy,89.3,78.0,0,Standard Monitoring
+ACC-0469,Brown-Shaw,EdTech,Indonesia,Organic,Enterprise,999.0,11988.0,8,88.6,Healthy,92.0,75.5,0,Standard Monitoring
+ACC-0259,Gutierrez-Lopez,Logistics,Indonesia,Outbound,Enterprise,999.0,11988.0,14,88.7,Healthy,73.3,94.5,0,Standard Monitoring
+ACC-0262,"Anderson, Roberts and Gilmore",Logistics,Indonesia,Outbound,Growth,299.0,3588.0,21,88.7,Healthy,85.0,82.6,0,Upsell Candidate
+ACC-0102,"Patterson, Smith and Jones",Logistics,Singapore,Organic,Starter,99.0,1188.0,7,88.8,Healthy,80.0,88.1,0,Upsell Candidate
+ACC-0346,Zhang PLC,Logistics,Indonesia,Organic,Starter,99.0,1188.0,3,88.8,Healthy,80.0,88.1,0,Upsell Candidate
+ACC-0167,"Hurst, Freeman and Nelson",E-Commerce,Philippines,Partner,Enterprise,999.0,11988.0,16,89.0,Healthy,77.3,91.3,0,Standard Monitoring
+ACC-0500,Kelly-Norman,E-Commerce,Malaysia,Partner,Enterprise,999.0,11988.0,5,89.1,Healthy,86.7,82.1,0,Standard Monitoring
+ACC-0101,Figueroa PLC,Healthcare,Malaysia,Organic,Enterprise,999.0,11988.0,5,89.2,Healthy,90.7,78.6,0,Standard Monitoring
+ACC-0322,Brock-Mcdonald,E-Commerce,Vietnam,Outbound,Enterprise,999.0,11988.0,10,89.2,Healthy,73.3,95.9,0,Standard Monitoring
+ACC-0003,"Mcclain, Miller and Henderson",E-Commerce,Thailand,Paid Ads,Starter,99.0,1188.0,10,89.3,Healthy,80.0,89.5,0,Upsell Candidate
+ACC-0217,Perez-White,Healthcare,Indonesia,Outbound,Enterprise,999.0,11988.0,12,89.4,Healthy,89.3,80.5,0,Standard Monitoring
+ACC-0064,"West, Henderson and Ramirez",E-Commerce,Singapore,Outbound,Enterprise,999.0,11988.0,24,89.6,Healthy,90.7,79.6,0,Standard Monitoring
+ACC-0083,Donovan-Harris,EdTech,Malaysia,Partner,Enterprise,999.0,11988.0,23,89.6,Healthy,93.3,77.0,0,Standard Monitoring
+ACC-0449,Lee-Cooke,EdTech,Vietnam,Partner,Growth,299.0,3588.0,21,89.6,Healthy,75.0,95.4,0,Upsell Candidate
+ACC-0452,Stanley PLC,E-Commerce,Indonesia,Organic,Enterprise,999.0,11988.0,9,89.8,Healthy,88.0,82.8,0,Standard Monitoring
+ACC-0480,Barnes PLC,Healthcare,Thailand,Paid Ads,Starter,99.0,1188.0,10,89.9,Healthy,80.0,91.2,0,Upsell Candidate
+ACC-0199,Ramirez Group,Manufacturing,Indonesia,Partner,Enterprise,999.0,11988.0,19,90.0,Healthy,94.7,76.8,0,Standard Monitoring
+ACC-0351,Fernandez and Sons,FinTech,Indonesia,Partner,Enterprise,999.0,11988.0,21,90.0,Healthy,96.0,75.4,0,Standard Monitoring
+ACC-0422,"Cole, Glass and Cunningham",FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,19,90.0,Healthy,80.0,91.5,0,Upsell Candidate
+ACC-0050,"Harris, Collins and Carney",E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,16,90.2,Healthy,80.0,91.9,0,Upsell Candidate
+ACC-0325,"Diaz, Gibbs and Smith",Manufacturing,Malaysia,Outbound,Growth,299.0,3588.0,9,90.3,Healthy,90.0,82.2,0,Upsell Candidate
+ACC-0103,"Mckee, Gardner and Davenport",E-Commerce,Malaysia,Paid Ads,Enterprise,999.0,11988.0,19,90.4,Healthy,90.7,81.8,0,Standard Monitoring
+ACC-0408,Roberts-Sullivan,Manufacturing,Indonesia,Organic,Growth,299.0,3588.0,7,90.4,Healthy,85.0,87.6,0,Upsell Candidate
+ACC-0446,"Osborn, Gaines and Davis",EdTech,Indonesia,Partner,Growth,299.0,3588.0,22,90.5,Healthy,90.0,83.0,0,Upsell Candidate
+ACC-0180,Howell and Sons,Manufacturing,Singapore,Partner,Starter,99.0,1188.0,21,90.5,Healthy,80.0,92.8,0,Upsell Candidate
+ACC-0284,"Sanford, Rivera and Garcia",Logistics,Indonesia,Organic,Enterprise,999.0,11988.0,17,90.7,Healthy,89.3,84.1,0,Standard Monitoring
+ACC-0434,"Miller, Lucas and Williams",Logistics,Indonesia,Outbound,Growth,299.0,3588.0,19,90.8,Healthy,80.0,93.8,0,Upsell Candidate
+ACC-0195,"Hernandez, Thompson and Boyd",Manufacturing,Philippines,Outbound,Growth,299.0,3588.0,15,90.9,Healthy,90.0,84.0,0,Upsell Candidate
+ACC-0069,Russell Group,E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,7,90.9,Healthy,80.0,94.0,0,Upsell Candidate
+ACC-0370,Edwards-Scott,FinTech,Singapore,Partner,Enterprise,999.0,11988.0,13,91.0,Healthy,84.0,90.2,0,Standard Monitoring
+ACC-0056,Jones-Young,FinTech,Malaysia,Organic,Growth,299.0,3588.0,3,91.0,Healthy,90.0,84.4,0,Upsell Candidate
+ACC-0428,Jones-Lin,FinTech,Indonesia,Paid Ads,Enterprise,999.0,11988.0,9,91.1,Healthy,82.7,92.0,0,Standard Monitoring
+ACC-0177,Curry Inc,FinTech,Vietnam,Partner,Enterprise,999.0,11988.0,16,91.1,Healthy,96.0,78.5,0,Standard Monitoring
+ACC-0201,"Barnett, Rogers and Snyder",FinTech,Malaysia,Organic,Growth,299.0,3588.0,16,91.1,Healthy,85.0,89.7,0,Upsell Candidate
+ACC-0295,"Brennan, Wallace and Benson",Healthcare,Philippines,Outbound,Growth,299.0,3588.0,7,91.1,Healthy,85.0,89.5,0,Upsell Candidate
+ACC-0456,Diaz-Ball,Manufacturing,Malaysia,Organic,Enterprise,999.0,11988.0,11,91.2,Healthy,86.7,88.3,0,Standard Monitoring
+ACC-0391,Frank-Bradley,FinTech,Indonesia,Organic,Growth,299.0,3588.0,4,91.3,Healthy,95.0,80.0,0,Upsell Candidate
+ACC-0187,Sanders-Espinoza,FinTech,Indonesia,Organic,Enterprise,999.0,11988.0,5,91.4,Healthy,93.3,82.2,0,Standard Monitoring
+ACC-0389,Bennett Group,EdTech,Indonesia,Paid Ads,Starter,99.0,1188.0,6,91.4,Healthy,80.0,95.5,0,Upsell Candidate
+ACC-0065,Baxter Inc,EdTech,Malaysia,Paid Ads,Growth,299.0,3588.0,10,91.5,Healthy,95.0,80.8,0,Upsell Candidate
+ACC-0120,"Rivera, Johnson and Wiley",E-Commerce,Indonesia,Paid Ads,Starter,99.0,1188.0,4,91.5,Healthy,80.0,95.6,0,Upsell Candidate
+ACC-0335,Price LLC,Logistics,Indonesia,Organic,Enterprise,999.0,11988.0,20,91.7,Healthy,86.7,89.5,0,Standard Monitoring
+ACC-0135,Mitchell-Jordan,Healthcare,Vietnam,Partner,Enterprise,999.0,11988.0,17,91.7,Healthy,82.7,93.7,0,Standard Monitoring
+ACC-0497,Blackwell LLC,Logistics,Indonesia,Outbound,Enterprise,999.0,11988.0,17,91.8,Healthy,81.3,95.2,0,Standard Monitoring
+ACC-0315,"Becker, Taylor and Davis",FinTech,Indonesia,Organic,Enterprise,999.0,11988.0,14,92.2,Healthy,92.0,85.6,0,Standard Monitoring
+ACC-0273,Morgan-French,Healthcare,Indonesia,Outbound,Enterprise,999.0,11988.0,12,92.4,Healthy,85.3,92.9,0,Standard Monitoring
+ACC-0053,Chapman and Sons,Logistics,Indonesia,Partner,Enterprise,999.0,11988.0,22,92.4,Healthy,88.0,90.4,0,Standard Monitoring
+ACC-0110,Johnson-Doyle,Healthcare,Indonesia,Organic,Enterprise,999.0,11988.0,15,92.5,Healthy,94.7,83.8,0,Standard Monitoring
+ACC-0372,Davis Inc,FinTech,Singapore,Organic,Enterprise,999.0,11988.0,22,92.8,Healthy,90.7,88.8,0,Standard Monitoring
+ACC-0096,Harris-Walters,E-Commerce,Singapore,Organic,Enterprise,999.0,11988.0,15,93.1,Healthy,92.0,88.4,0,Standard Monitoring
+ACC-0310,Smith-Grimes,FinTech,Indonesia,Organic,Growth,299.0,3588.0,13,93.2,Healthy,85.0,95.6,0,Upsell Candidate
+ACC-0081,"Sanchez, Wheeler and Harvey",E-Commerce,Malaysia,Partner,Growth,299.0,3588.0,21,93.7,Healthy,90.0,92.1,0,Upsell Candidate
+ACC-0033,"Ferrell, Rice and Maddox",E-Commerce,Singapore,Paid Ads,Enterprise,999.0,11988.0,19,93.9,Healthy,86.7,95.8,0,Standard Monitoring
+ACC-0490,Cooper Ltd,Logistics,Vietnam,Organic,Growth,299.0,3588.0,19,93.9,Healthy,90.0,92.6,0,Upsell Candidate
+ACC-0141,Hernandez Inc,E-Commerce,Indonesia,Partner,Enterprise,999.0,11988.0,14,94.2,Healthy,93.3,90.2,0,Standard Monitoring
+ACC-0194,Reid-Poole,Manufacturing,Indonesia,Partner,Growth,299.0,3588.0,11,94.4,Healthy,90.0,94.0,0,Upsell Candidate
+ACC-0002,Doyle Ltd,Logistics,Indonesia,Organic,Enterprise,999.0,11988.0,14,94.7,Healthy,94.7,90.3,0,Standard Monitoring
+ACC-0043,Rodriguez LLC,E-Commerce,Singapore,Organic,Growth,299.0,3588.0,6,94.7,Healthy,90.0,94.8,0,Upsell Candidate
+ACC-0321,Coffey-Phillips,FinTech,Indonesia,Paid Ads,Growth,299.0,3588.0,11,95.1,Healthy,95.0,91.1,0,Upsell Candidate
+ACC-0129,"Mccall, Hanson and Alvarado",E-Commerce,Indonesia,Organic,Growth,299.0,3588.0,7,95.2,Healthy,95.0,91.2,0,Upsell Candidate
+ACC-0189,Garcia LLC,FinTech,Singapore,Organic,Enterprise,999.0,11988.0,6,97.0,Healthy,97.3,94.0,0,Standard Monitoring
