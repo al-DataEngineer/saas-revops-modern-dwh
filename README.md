@@ -43,7 +43,7 @@ flowchart LR
 ```
 
 ### dbt Lineage Graph
-![dbt Lineage](docs/dbt_lineage.png)
+![Grafik Silsilah dbt](docs/dbt_lineage.png)
 
 ---
 
